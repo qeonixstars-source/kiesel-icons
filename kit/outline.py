@@ -8,6 +8,9 @@ def hollow(q,w=LW,keep=.95):
         core=q.buffer(-w,quad_segs=Q).buffer(-keep,quad_segs=Q).buffer(keep,quad_segs=Q)
         core=U(*[p for p in parts(core) if p.area>2.2]) if not core.is_empty else core
         if not core.is_empty:break
+    big_=max([p.area for p in parts(core)],default=0)
+    if core.area<.05*q.area and q.area>25:core=Polygon()
+    elif big_>12:core=U(*[p for p in parts(core) if p.area>4.6])
     return q.difference(core),core
 def outline(g):
     out=[];P=parts(g);used=set()
@@ -82,6 +85,7 @@ def variant(n,new):
             return line(lambda:fam(n,b))
     return line(lambda:auto(n))
 import build
+from shapely.geometry import Polygon
 from ext import cen
 def _linebase(b):
     n=b;build.MODE['on']=False

@@ -3,9 +3,10 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import cairosvg,numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from build import *
-import over,new,outline,io,json,os,re
+import over,new,outline,touch,io,json,os,re
 R=os.path.abspath('..');PNG=f'{R}/png';TODO=json.load(open('todo.json'))
 m=json.load(open('../manifest.json'))
+MAST=set(MM)
 NAMES=sorted(set(TODO)|set(O)|{'file-plus'}|set(new.N))
 def geo(n):
     if n in new.N:return new.N[n][2]
@@ -14,6 +15,7 @@ def one(n):
     a=export(n,geo(n),'svg','android','kiesel_');b=export(n,outline.variant(n,new),'outline','android-outline','kiesel_outline_')
     return n,a[1],a[2]+['outline '+e for e in b[2]],b[1]
 def export(n,g,DS,DA,PRE):
+    if n not in MAST:g=touch.tidy(g,'spark' in n or 'star' in n or n in('astroid','planet','prompt','ai-brain','ai-chat'))
     t=svg(g);e=[];open(f'{R}/{DS}/{n}.svg','w').write(t)
     im=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=t.encode(),output_width=768,output_height=768))).split()[3];b=np.array(im)>127
     ys,xs=np.where(b);k=32
@@ -43,7 +45,7 @@ if __name__=='__main__':
     print('dups',[v for v in seen.values() if len(v)>1]);print('bytes',sum(len(t) for _,t,_,_ in res),max((len(t),n) for n,t,_,_ in res))
     print('missing',{i['name'] for i in m['icons']}-set(NAMES),'extras',sorted(set(NAMES)-{i['name'] for i in m['icons']}))
     for i in m['icons']:i['status']='reviewed'
-    m['extras']=sorted(set(NAMES)-{i['name'] for i in m['icons']}-set(new.N));m['version']='1.4.1'
+    m['extras']=sorted(set(NAMES)-{i['name'] for i in m['icons']}-set(new.N));m['version']='1.5.0'
     m['expansion']=[{'name':n,'category':a.split(':')[0],'tags':t} for n,(a,t,_) in new.N.items()];json.dump(m,open(f'{R}/manifest.json','w'),indent=1)
     f=ImageFont.load_default(size=11);F=ImageFont.load_default(size=26);cat={}
     for i in m['icons']:

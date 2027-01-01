@@ -19,6 +19,8 @@ python3 kit/show.py bell sparkle        # writes preview.png to look at single i
 | `engine.py`, `build.py` | rules that turn a Lucide icon from `vendor/lucide` into a Kiesel shape |
 | `over.py`, `align.py`, `simple.py` | hand-drawn corrections in the dict `OV` |
 | `fresh.py` | letter A (`AA`), notebook, notepad and hand-drawn not filled versions in the dict `OUTLINE` |
+| `touch.py` | 1.5 redraws (`OV`, `NEW`, `OUTLINE`) and `tidy()`, the last clean-up step for every icon except the original masters |
+| `lint.py` | `python3 kit/lint.py svg` or `outline`: lists crumbs, pinholes, hairlines and clogged gaps |
 | `outline.py` | `variant(name)`: the not filled version of any icon, built automatically unless `OUTLINE` has one |
 | `new.py` | icons that do not exist in Lucide: `add(category, name, tags, geometry)`; badge variants in the table `MX` |
 | `pack.py` | export and checks |

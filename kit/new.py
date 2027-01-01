@@ -3,7 +3,8 @@ from build import *
 import over,simple
 from over import place_badge,SQ
 N={}   # name -> (category, tags, geometry)
-def add(cat,name,tags,g): N[name]=(cat,tags.split(),center(g))
+from touch import NEW as TOUCH,digit
+def add(cat,name,tags,g): N[name]=(cat,tags.split(),center(TOUCH.get(name,g)))
 L=lambda w,*p:line(list(p),w)
 B=box
 P=lambda *p,k=.6:poly(list(p),k)
@@ -55,7 +56,7 @@ sty=simple.sty
 ST=cen(sty(),12.2,11.8)
 TIP=(3.9,20.1)
 add('stylus','stylus','pen digital tablet s-pen draw',ST)
-for n,t,g in(('charging','power battery zap',bolt_(9)),('settings','config cog gear',g_gear(4.5,8,1.5)),('check','connected ok',g_check(2.5)),('x','disconnected remove',g_x(3.8,2.4)),('plus','add pair',g_plus(3.8,2.4)),('sync','pair refresh',g_sync(3.5,2.1)),('sparkles','ai magic',g_spark(4.7)),('search','find lost',g_search(1.1)),('exclamation-point','warning alert',sc(g_excl(),1.05)),('bluetooth','wireless pair connect',fit(raw('bluetooth'),0,0,h=9.6))):
+for n,t,g in(('charging','power battery zap',bolt_(9)),('settings','config cog gear',g_gear(4.5,8,1.5)),('check','connected ok',g_check(2.5)),('x','disconnected remove',g_x(3.8,2.4)),('plus','add pair',g_plus(3.8,2.4)),('sync','pair refresh',g_sync(3.5,2.1)),('sparkles','ai magic',g_spark(4.7)),('search','find lost',g_search(1.1)),('exclamation-point','warning alert',sc(g_excl(),1.05)),('bluetooth','wireless pair connect',line([(-2.9,-2.8),(2.8,2.6),(0,5.2),(0,-5.2),(2.8,-2.6),(-2.9,2.8)],1.5))):
     add('stylus','stylus-'+n,'pen digital '+t,place_badge(cen(sty(),10.8,10.8),g,17.9,17.6))
 add('stylus','stylus-off','pen digital disabled',off(rot(ST,-90,(12,12)),) if 0 else U(soft(D(ST,slash().buffer(1.4)),.4,0),slash()))
 SU=m(sc(sty(),.84),14.4,9.4)
@@ -65,7 +66,7 @@ add('stylus','stylus-double-tap','click touch twice',U(m(SU,1,-1),arc(tip[0]+1,t
 add('stylus','stylus-hover','air proximity float',U(m(SU,1,-2.6),*[L(2.1,(x,21.6),(x+.9,21.6)) for x in(2.6,7.2,11.8,16.4,21)]))
 add('stylus','stylus-write','handwriting note ink',U(m(SU,1,-2.4),line([(6.4,21.4)]+[(8+i*.5,21-1.1*math.sin(i*.62)) for i in range(0,26)],2.2)))
 add('stylus','stylus-tilt','angle shading degrees',U(SU,L(2.3,(3.4,21.4),(20.6,21.4)),arc(tip[0],tip[1]+1,11.4,-26,-2,2.1)))
-add('stylus','stylus-pressure','force sensitivity weight',U(m(SU,1,-2.8),P((2.4,21.6,.4),(21.6,18.6,1.6),(21.6,23,1.6))))
+add('stylus','stylus-pressure','force sensitivity weight',U(m(SU,1,-2.8),P((2,20.2,.9),(22,17.8,1.6),(22,23,1.6),(2,22.6,.9))))
 TB=D(B(11,13,9.8,8.6,4))
 add('stylus','stylus-tablet','drawing tablet note device',gap(m(TB,-.2,.8),m(sc(sty(),.66),16.2,8.2)))
 add('stylus','palm-rejection','hand touch ignore tablet',off(R_('hand',h=20.5)))
@@ -130,8 +131,8 @@ def sk(num,fwd):
     g=soft(U(arc(12,13,8.9,0,262,2.5),P((11,.4,.9),(17,4.4,1),(11,8.4,.9))),0,.3)
     return U(g if fwd else flip(g),num)
 d1=L(1.9,(8.4,11.2),(9.8,10.4),(9.8,16.2));d0=D(B(14,13.3,2.5,3.9,2.3),B(14,13.3,.75,2.1,.7));d3=line([(7.6,10.5),(10.2,10.5),(8.9,12.6),(10.5,13.5),(10.3,15.6),(8.6,16.2),(7.4,15.6)],1.8)
-add('media','skip-forward-10','seconds seek player',sk(U(d1,d0),True));add('media','skip-back-10','seconds rewind player',sk(U(d1,d0),False))
-add('media','skip-forward-30','seconds seek player',sk(U(d3,m(d0,.4,0)),True));add('media','skip-back-30','seconds rewind player',sk(U(d3,m(d0,.4,0)),False))
+add('media','skip-forward-10','seconds seek player',sk(U(digit(1,9,13.3,7,1.8),digit(0,14,13.3,7,1.8)),True));add('media','skip-back-10','seconds rewind player',sk(U(digit(1,9,13.3,7,1.8),digit(0,14,13.3,7,1.8)),False))
+add('media','skip-forward-30','seconds seek player',sk(U(digit(3,9.3,13.3,7,1.7),digit(0,14.5,13.3,7,1.7)),True));add('media','skip-back-30','seconds rewind player',sk(U(digit(3,9.3,13.3,7,1.7),digit(0,14.5,13.3,7,1.7)),False))
 add('media','lyrics','song text karaoke',D(raw('message-square'),m(note_(8.4),12,10.4)))
 add('media','equalizer-bars','music playing sound',U(*[L(3.2,(x,20.4),(x,y)) for x,y in((3.4,12),(9.1,5),(14.9,14.6),(20.6,8.4))]))
 add('media','vinyl','record album music player',gap(c(15,12,8.2).difference(c(15,12,1.5)),B(7.6,12,6.2,8.8,2.8)))
@@ -256,7 +257,7 @@ add('shapes','hearts','love couple likes',gap(fit(M['heart'],15.8,14.8,w=13.4),f
 def burst(n,R,r,d=1.3):return m(P(*[((R if i%2==0 else r)*math.sin(math.pi*i/n),-(R if i%2==0 else r)*math.cos(math.pi*i/n),d) for i in range(2*n)]),12,12)
 BU=burst(10,11.2,8.5)
 add('shapes','starburst','new sale sticker seal',BU)
-for n,t,g in(('percent','sale discount offer',cen(raw('percent'),0,0)),('check','verified approved',g_check(2.5)),('star','award best',g_star(8.6)),('heart','love favorite',g_heart(8.4)),('exclamation-point','attention news',sc(g_excl(),1.1))):add('shapes','starburst-'+n,'seal sticker '+t,D(BU,m(sc(g,.42) if n=='percent' else g,12,12)))
+for n,t,g in(('percent','sale discount offer',U(L(2,(-2.9,2.9),(2.9,-2.9)),c(-2.8,-2.5,1.45),c(2.8,2.5,1.45))),('check','verified approved',g_check(2.5)),('star','award best',g_star(8.6)),('heart','love favorite',g_heart(8.4)),('exclamation-point','attention news',sc(g_excl(),1.1))):add('shapes','starburst-'+n,'seal sticker '+t,D(BU,m(g,12,12)))
 # calendar with a heavy header band: content stands free in the window
 CB=D(B(12,12,10.4,10.4,6.2),B(12,13.8,8,6.3,4.2));dy=13.8
 dig=lambda *p:line(list(p),2)
@@ -283,7 +284,7 @@ for n,t,g in(('check','done',g_check(2.2)),('plus','add',g_plus(3.3,2.1)),('x','
 HAND=len(N)
 # ---------------- missing badge variants, built like the rest of the set
 GL={'plus':g_plus(3.8,2.45),'minus':g_minus(3.8,2.5),'check':g_check(2.5),'x':g_x(3.8,2.45),'star':g_star(9.4),'heart':g_heart(9),'lock':g_lock(1.1),'clock':g_clock(4.7,1.75),'cog':g_gear(4.6,8,1.5),'search':g_search(1.12),'pen':g_pen(9),
- 'arrow-up':g_arrow(0,1.15),'arrow-down':g_arrow(180,1.15),'arrow-right':g_arrow(90,1.15),'sparkles':g_spark(5),'user':g_user(1.12),'exclamation-point':sc(g_excl(),1.05),'question-mark':sc(g_quest(2.1),1.05),'zap':bolt_(9.4),'sync':g_sync(3.6,2.15),'shield':g_shield(1.15),'key':g_key(1.08),'bell':fit(raw('bell'),0,0,h=9.4),'play':g_play(1.05),'dot':c(0,0,3.4),'pin':fit(raw('map-pin'),0,0,h=10)}
+ 'arrow-up':g_arrow(0,1.15),'arrow-down':g_arrow(180,1.15),'arrow-right':g_arrow(90,1.15),'sparkles':g_spark(5),'user':g_user(1.12),'exclamation-point':sc(g_excl(),1.05),'question-mark':sc(g_quest(2.1),1.05),'zap':bolt_(9.4),'sync':g_sync(3.6,2.15),'shield':g_shield(1.15),'key':g_key(1.08),'bell':U(m(fit(max(parts(raw('bell')),key=lambda q:q.area),0,0,h=7.6),0,-1.1),L(1.9,(-.8,4.6),(.8,4.6))),'play':g_play(1.05),'dot':c(0,0,3.4),'pin':fit(raw('map-pin'),0,0,h=10)}
 TG={'plus':'add new','minus':'remove','check':'done ok','x':'delete cancel','star':'favorite','heart':'like love','lock':'secure private','clock':'time recent','cog':'settings','search':'find','pen':'edit','arrow-up':'upload','arrow-down':'download','arrow-right':'move next','sparkles':'ai magic','user':'person account','exclamation-point':'warning alert','question-mark':'help','zap':'fast power','sync':'refresh','shield':'security safe','key':'access','bell':'reminder notify','play':'start','dot':'unread new','pin':'location','off':'disabled'}
 MX='''folder:star sparkles exclamation-point question-mark shield play bell zap
 image:check x heart star lock search pen clock cog user
@@ -397,6 +398,9 @@ def _rings():
     for n,g in(('check',g_check(2)),('plus',g_plus(3,1.9)),('x',g_x(3,1.9)),('exclamation-point',sc(g_excl(),.75)),('zap',bolt_(6.4))):build.OUTLINE['bell-ring-'+n]=U(e,m(sc(g,.88),12,11.2))
 import build
 _rings()
+from touch import inv
+for n in('owl','pumpkin','outlet','butterfly','ufo','strawberry','robot-happy','lockers','ladybug'):build.OUTLINE[n]=inv(N[n][2] if n in N else build.raw(n))
+
 if __name__=='__main__':
     print(HAND,len(N)-HAND,'skipped',skipped);import sheet,shutil
     print('clash',[n for n in N if n in ALL or n in O])

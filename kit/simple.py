@@ -42,3 +42,4 @@ def sty(n=True):
     return rot(soft(D(g,Polygon([(-4,6.9),(4,6.9),(4,8.1),(-4,8.1)])),.22,0),45)
 _h=fit(M['heart'],12,12,w=21.8)
 OV['heart-handshake']=soft(D(_h,line([(13.4,1),(13.2,5.2),(8.9,9.4)]+[(10.35+2.05*math.cos(math.radians(a)),10.85+2.05*math.sin(math.radians(a))) for a in range(225,44,-9)]+[(14.1,10.1),(20.6,16.4)],1.6),L(1.6,(11.6,15.2),(14.6,18.2))),.35,0)
+import touch
