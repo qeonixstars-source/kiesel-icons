@@ -1,0 +1,7 @@
+png/
+__pycache__/
+kit/n/
+kit/n*.png
+preview.png
+*.zip
+.env*
