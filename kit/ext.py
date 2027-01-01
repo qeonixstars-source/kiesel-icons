@@ -50,13 +50,14 @@ def halo(g,gap=1.4):
     """negative outline: the badge silhouette grown by an even gap (holes ignored, tiny notches closed)"""
     f=U(*[Polygon(p.exterior) for p in getattr(g,'geoms',[g])])
     return f.buffer(gap+.9,quad_segs=Q).buffer(-.9,quad_segs=Q)
-KEY=lambda g:round(g.area/g.length**2,7)   # same for moved or scaled copies
+KEY=lambda g:(round(g.area/g.length**2,6),round((g.bounds[2]-g.bounds[0])/(g.bounds[3]-g.bounds[1]),3))   # same for moved or scaled copies
 REC={}   # area of a badge icon -> (base, badge), so that outline.py can rebuild it as a line icon
 LINE={'on':False}
 def bite(base,g,gap=1.4,r=.4,keep=2.2):
     b=soft(base.difference(halo(g,gap)),r,0)
     if LINE['on']:keep=.9
-    b=U(*[p for p in getattr(b,'geoms',[b]) if p.area>keep])
+    W_=getattr(base,'geoms',[base])
+    b=U(*[p for p in getattr(b,'geoms',[b]) if p.area>keep and not(p.area<3.6 and any(w.area>2.3*p.area and w.intersects(p) for w in W_))])   # no leftovers of a cut part
     REC[KEY(U(b,g))]=(base,g)
     return b
 # ---------- masters

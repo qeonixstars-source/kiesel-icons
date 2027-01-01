@@ -9,7 +9,8 @@ def hollow(q,w=LW,keep=.95):
         core=U(*[p for p in parts(core) if p.area>2.2]) if not core.is_empty else core
         if not core.is_empty:break
     big_=max([p.area for p in parts(core)],default=0)
-    if core.area<.05*q.area and q.area>25:core=Polygon()
+    if core.area<.1*q.area and q.area<32:core=Polygon()   # no pinholes in small marks
+    elif core.area<.05*q.area and q.area>25:core=Polygon()
     elif big_>12:core=U(*[p for p in parts(core) if p.area>4.6])
     return q.difference(core),core
 def outline(g):

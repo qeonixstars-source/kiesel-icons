@@ -20,6 +20,7 @@ python3 kit/show.py bell sparkle        # writes preview.png to look at single i
 | `over.py`, `align.py`, `simple.py` | hand-drawn corrections in the dict `OV` |
 | `fresh.py` | letter A (`AA`), notebook, notepad and hand-drawn not filled versions in the dict `OUTLINE` |
 | `touch.py` | 1.5 redraws (`OV`, `NEW`, `OUTLINE`) and `tidy()`, the last clean-up step for every icon except the original masters |
+| `polish.py` | 1.6 redraws from the review of every icon; `late(N)` holds not filled versions of own icons |
 | `lint.py` | `python3 kit/lint.py svg` or `outline`: lists crumbs, pinholes, hairlines and clogged gaps |
 | `outline.py` | `variant(name)`: the not filled version of any icon, built automatically unless `OUTLINE` has one |
 | `new.py` | icons that do not exist in Lucide: `add(category, name, tags, geometry)`; badge variants in the table `MX` |

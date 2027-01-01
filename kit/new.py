@@ -371,7 +371,7 @@ for row in MX.split('\n'):
     for s in ss.split():
         n=f'{b}-{s}'
         if n in ALL or n in O or n in N or n=='car-zap-2' or (b not in ALL and b not in O):skipped.append(n);continue
-        base={'smartphone':center(D(PH,L(2,(10.9,4.4),(13.1,4.4)))),'tablet':B(12,12,8.9,10.8,4),'house':center(H),'package':simple.align.PK}.get(b) or center(raw(b))
+        base={'smartphone':center(D(PH,L(2,(10.9,4.4),(13.1,4.4)))),'tablet':B(12,12,8.9,10.8,4),'house':center(H),'package':simple.align.PK,'wallet':over.OV['wallet-plain']}.get(b) or center(raw(b))
         if b=='tag' and s=='off':
             sl=L(2.5,(20.9,3.1),(3.1,20.9));g=U(soft(D(base,sl.buffer(1.4)),.4,0),sl)
         elif s=='off':g=off(base)
@@ -387,9 +387,9 @@ for row in MX.split('\n'):
             gl=m(GL[s],x,y);cut=[]
             for p in parts(base):
                 for q in parts(soft(D(p,halo(gl,1.35)),.4,0)):
-                    if q.area>.97*p.area or q.area>max(2.2,min(4.5,.35*p.area)):cut.append(q)
+                    if q.area>.97*p.area or q.area>max(2.2,min(7,.45*p.area)):cut.append(q)
             g=U(*cut,gl)
-        if s!='off' and b not in('headphones','battery'):RX[n]=(b,base,gl,None if b in('smartphone','tablet','house','package') else k)
+        if s!='off' and b not in('headphones','battery'):RX[n]=(b,base,gl,None if b in('smartphone','tablet','house','package','wallet') else k)
         cat=next((i for i in [b]),b);N[n]=('variants:'+b,(b.replace('-',' ')+' '+TG[s]).split(),center(g))
 # not filled versions that need more air than the filled ones
 def _rings():
@@ -399,7 +399,9 @@ def _rings():
 import build
 _rings()
 from touch import inv
-for n in('owl','pumpkin','outlet','butterfly','ufo','strawberry','robot-happy','lockers','ladybug'):build.OUTLINE[n]=inv(N[n][2] if n in N else build.raw(n))
+for n in('multiple-choice','ui-search-bar','owl','pumpkin','outlet','butterfly','ufo','strawberry','robot-happy','lockers','ladybug'):build.OUTLINE[n]=inv(N[n][2] if n in N else build.raw(n))
+import polish
+polish.late(N)
 
 if __name__=='__main__':
     print(HAND,len(N)-HAND,'skipped',skipped);import sheet,shutil
