@@ -1,4 +1,4 @@
-# Kiesel Icons 1.4.0
+# Kiesel Icons 1.4.1
 2971 soft icons on a 24x24 grid, each one filled and not filled, covering all Lucide names plus many additions.
 
 ## [➜ Alle Icons mit ID ansehen](ICONS.md)

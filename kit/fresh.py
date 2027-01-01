@@ -97,4 +97,16 @@ def _io(inn):
 OO['folder-input']=_io(True);OO['folder-output']=_io(False)
 OO['folder-root']=U(RF,D(c(12,13,2.9),c(12,13,1.15)),L(1.9,(12,15.4),(12,20.4)).intersection(F_))
 OO['grade']=U(R(B(12,12,8,10.3,4.4)),AA(6.9,8.6,13.9,17.2,1.6),m(sc(g_plus(3,2.1),.66),15.3,8))
+# ---- clipboard: one sheet, one clip, one even gap
+_cb=B(12,12.9,9,9.7,4.2);_cl=B(12,3.9,3.7,2.6,2.1)
+OV['clipboard']=U(soft(D(_cb,halo(_cl,1.35)),.85,0),_cl)
+OO['clipboard']=U(soft(D(R(_cb),halo(_cl,1.25)),.3,0),_cl)
+build.BODY['clipboard']=(12,15)
+# ---- languages: open counters in both letters
+def _lang(w,a):
+    z=soft(U(L(w,(7.4,2.3),(7.4,5)),L(w,(2.3,5.3),(12.5,5.3)),line(bez((10.3,5.3),(9.5,9.6),(7.2,12.7),(2.8,14.9)),w),line(bez((4.5,8.9),(5.5,11.6),(8,13.8),(11.2,14.9)),w)),0,.12)
+    return U(z,AA(12.1,11.2,22.9,22.6,a))
+OV['languages']=_lang(2.15,2.3);OO['languages']=_lang(1.7,1.8)
+for n,a in(('clipboard-copy',-90),('clipboard-paste',90)):
+    g=m(g_arrow(a,1.3),18.2,15.6);OV[n]=center(U(bite(m(OV['clipboard'],-.9,0),g,1.35),g));OO[n]=center(U(bite(m(OO['clipboard'],-.9,0),g,1.35,.3),g))
 raw.cache_clear()
