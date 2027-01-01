@@ -3,6 +3,7 @@
 
 ![Overview](lists/overview.png)
 
+- `icons.html` searchable table of all icons and IDs, works offline: download it and open it in a browser
 - `svg/` one path per icon, `fill="currentColor"`
 - `android/` VectorDrawables, prefixed `kiesel_` (Android 7+)
 - `lists/` image lists per category and `all-lists.pdf`
