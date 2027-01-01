@@ -4,45 +4,45 @@
 
 [← U](u.md) · [Alle Buchstaben](../../ICONS.md) · [W →](w.md)
 
-| Nr. | Icon | ID |
-|---:|:---:|:---|
-| 2824 | <img src="../preview/van.svg" width="52" height="52" alt="van"> | [`van`](../../svg/van.svg) |
-| 2825 | <img src="../preview/variable.svg" width="52" height="52" alt="variable"> | [`variable`](../../svg/variable.svg) |
-| 2826 | <img src="../preview/vault.svg" width="52" height="52" alt="vault"> | [`vault`](../../svg/vault.svg) |
-| 2827 | <img src="../preview/vector-polygon.svg" width="52" height="52" alt="vector-polygon"> | [`vector-polygon`](../../svg/vector-polygon.svg) |
-| 2828 | <img src="../preview/vector-square.svg" width="52" height="52" alt="vector-square"> | [`vector-square`](../../svg/vector-square.svg) |
-| 2829 | <img src="../preview/vegan.svg" width="52" height="52" alt="vegan"> | [`vegan`](../../svg/vegan.svg) |
-| 2830 | <img src="../preview/venetian-mask.svg" width="52" height="52" alt="venetian-mask"> | [`venetian-mask`](../../svg/venetian-mask.svg) |
-| 2831 | <img src="../preview/venus.svg" width="52" height="52" alt="venus"> | [`venus`](../../svg/venus.svg) |
-| 2832 | <img src="../preview/venus-and-mars.svg" width="52" height="52" alt="venus-and-mars"> | [`venus-and-mars`](../../svg/venus-and-mars.svg) |
-| 2833 | <img src="../preview/vibrate.svg" width="52" height="52" alt="vibrate"> | [`vibrate`](../../svg/vibrate.svg) |
-| 2834 | <img src="../preview/vibrate-off.svg" width="52" height="52" alt="vibrate-off"> | [`vibrate-off`](../../svg/vibrate-off.svg) |
-| 2835 | <img src="../preview/video.svg" width="52" height="52" alt="video"> | [`video`](../../svg/video.svg) |
-| 2836 | <img src="../preview/video-call.svg" width="52" height="52" alt="video-call"> | [`video-call`](../../svg/video-call.svg) |
-| 2837 | <img src="../preview/video-check.svg" width="52" height="52" alt="video-check"> | [`video-check`](../../svg/video-check.svg) |
-| 2838 | <img src="../preview/video-clock.svg" width="52" height="52" alt="video-clock"> | [`video-clock`](../../svg/video-clock.svg) |
-| 2839 | <img src="../preview/video-cog.svg" width="52" height="52" alt="video-cog"> | [`video-cog`](../../svg/video-cog.svg) |
-| 2840 | <img src="../preview/video-lock.svg" width="52" height="52" alt="video-lock"> | [`video-lock`](../../svg/video-lock.svg) |
-| 2841 | <img src="../preview/video-minus.svg" width="52" height="52" alt="video-minus"> | [`video-minus`](../../svg/video-minus.svg) |
-| 2842 | <img src="../preview/video-off.svg" width="52" height="52" alt="video-off"> | [`video-off`](../../svg/video-off.svg) |
-| 2843 | <img src="../preview/video-plus.svg" width="52" height="52" alt="video-plus"> | [`video-plus`](../../svg/video-plus.svg) |
-| 2844 | <img src="../preview/video-sparkles.svg" width="52" height="52" alt="video-sparkles"> | [`video-sparkles`](../../svg/video-sparkles.svg) |
-| 2845 | <img src="../preview/video-star.svg" width="52" height="52" alt="video-star"> | [`video-star`](../../svg/video-star.svg) |
-| 2846 | <img src="../preview/video-user.svg" width="52" height="52" alt="video-user"> | [`video-user`](../../svg/video-user.svg) |
-| 2847 | <img src="../preview/video-x.svg" width="52" height="52" alt="video-x"> | [`video-x`](../../svg/video-x.svg) |
-| 2848 | <img src="../preview/videotape.svg" width="52" height="52" alt="videotape"> | [`videotape`](../../svg/videotape.svg) |
-| 2849 | <img src="../preview/view.svg" width="52" height="52" alt="view"> | [`view`](../../svg/view.svg) |
-| 2850 | <img src="../preview/vinyl.svg" width="52" height="52" alt="vinyl"> | [`vinyl`](../../svg/vinyl.svg) |
-| 2851 | <img src="../preview/virus.svg" width="52" height="52" alt="virus"> | [`virus`](../../svg/virus.svg) |
-| 2852 | <img src="../preview/virus-off.svg" width="52" height="52" alt="virus-off"> | [`virus-off`](../../svg/virus-off.svg) |
-| 2853 | <img src="../preview/voicemail.svg" width="52" height="52" alt="voicemail"> | [`voicemail`](../../svg/voicemail.svg) |
-| 2854 | <img src="../preview/volcano.svg" width="52" height="52" alt="volcano"> | [`volcano`](../../svg/volcano.svg) |
-| 2855 | <img src="../preview/volleyball.svg" width="52" height="52" alt="volleyball"> | [`volleyball`](../../svg/volleyball.svg) |
-| 2856 | <img src="../preview/volume.svg" width="52" height="52" alt="volume"> | [`volume`](../../svg/volume.svg) |
-| 2857 | <img src="../preview/volume-1.svg" width="52" height="52" alt="volume-1"> | [`volume-1`](../../svg/volume-1.svg) |
-| 2858 | <img src="../preview/volume-2.svg" width="52" height="52" alt="volume-2"> | [`volume-2`](../../svg/volume-2.svg) |
-| 2859 | <img src="../preview/volume-off.svg" width="52" height="52" alt="volume-off"> | [`volume-off`](../../svg/volume-off.svg) |
-| 2860 | <img src="../preview/volume-x.svg" width="52" height="52" alt="volume-x"> | [`volume-x`](../../svg/volume-x.svg) |
-| 2861 | <img src="../preview/vote.svg" width="52" height="52" alt="vote"> | [`vote`](../../svg/vote.svg) |
+| Nr. | Gefüllt | Nicht gefüllt | ID |
+|---:|:---:|:---:|:---|
+| 2844 | <img src="../preview/van.svg" width="52" height="52" alt="van"> | <img src="../preview-outline/van.svg" width="52" height="52" alt="van, nicht gefüllt"> | `van`<br>[SVG](../../svg/van.svg) · [Outline](../../outline/van.svg) |
+| 2845 | <img src="../preview/variable.svg" width="52" height="52" alt="variable"> | <img src="../preview-outline/variable.svg" width="52" height="52" alt="variable, nicht gefüllt"> | `variable`<br>[SVG](../../svg/variable.svg) · [Outline](../../outline/variable.svg) |
+| 2846 | <img src="../preview/vault.svg" width="52" height="52" alt="vault"> | <img src="../preview-outline/vault.svg" width="52" height="52" alt="vault, nicht gefüllt"> | `vault`<br>[SVG](../../svg/vault.svg) · [Outline](../../outline/vault.svg) |
+| 2847 | <img src="../preview/vector-polygon.svg" width="52" height="52" alt="vector-polygon"> | <img src="../preview-outline/vector-polygon.svg" width="52" height="52" alt="vector-polygon, nicht gefüllt"> | `vector-polygon`<br>[SVG](../../svg/vector-polygon.svg) · [Outline](../../outline/vector-polygon.svg) |
+| 2848 | <img src="../preview/vector-square.svg" width="52" height="52" alt="vector-square"> | <img src="../preview-outline/vector-square.svg" width="52" height="52" alt="vector-square, nicht gefüllt"> | `vector-square`<br>[SVG](../../svg/vector-square.svg) · [Outline](../../outline/vector-square.svg) |
+| 2849 | <img src="../preview/vegan.svg" width="52" height="52" alt="vegan"> | <img src="../preview-outline/vegan.svg" width="52" height="52" alt="vegan, nicht gefüllt"> | `vegan`<br>[SVG](../../svg/vegan.svg) · [Outline](../../outline/vegan.svg) |
+| 2850 | <img src="../preview/venetian-mask.svg" width="52" height="52" alt="venetian-mask"> | <img src="../preview-outline/venetian-mask.svg" width="52" height="52" alt="venetian-mask, nicht gefüllt"> | `venetian-mask`<br>[SVG](../../svg/venetian-mask.svg) · [Outline](../../outline/venetian-mask.svg) |
+| 2851 | <img src="../preview/venus.svg" width="52" height="52" alt="venus"> | <img src="../preview-outline/venus.svg" width="52" height="52" alt="venus, nicht gefüllt"> | `venus`<br>[SVG](../../svg/venus.svg) · [Outline](../../outline/venus.svg) |
+| 2852 | <img src="../preview/venus-and-mars.svg" width="52" height="52" alt="venus-and-mars"> | <img src="../preview-outline/venus-and-mars.svg" width="52" height="52" alt="venus-and-mars, nicht gefüllt"> | `venus-and-mars`<br>[SVG](../../svg/venus-and-mars.svg) · [Outline](../../outline/venus-and-mars.svg) |
+| 2853 | <img src="../preview/vibrate.svg" width="52" height="52" alt="vibrate"> | <img src="../preview-outline/vibrate.svg" width="52" height="52" alt="vibrate, nicht gefüllt"> | `vibrate`<br>[SVG](../../svg/vibrate.svg) · [Outline](../../outline/vibrate.svg) |
+| 2854 | <img src="../preview/vibrate-off.svg" width="52" height="52" alt="vibrate-off"> | <img src="../preview-outline/vibrate-off.svg" width="52" height="52" alt="vibrate-off, nicht gefüllt"> | `vibrate-off`<br>[SVG](../../svg/vibrate-off.svg) · [Outline](../../outline/vibrate-off.svg) |
+| 2855 | <img src="../preview/video.svg" width="52" height="52" alt="video"> | <img src="../preview-outline/video.svg" width="52" height="52" alt="video, nicht gefüllt"> | `video`<br>[SVG](../../svg/video.svg) · [Outline](../../outline/video.svg) |
+| 2856 | <img src="../preview/video-call.svg" width="52" height="52" alt="video-call"> | <img src="../preview-outline/video-call.svg" width="52" height="52" alt="video-call, nicht gefüllt"> | `video-call`<br>[SVG](../../svg/video-call.svg) · [Outline](../../outline/video-call.svg) |
+| 2857 | <img src="../preview/video-check.svg" width="52" height="52" alt="video-check"> | <img src="../preview-outline/video-check.svg" width="52" height="52" alt="video-check, nicht gefüllt"> | `video-check`<br>[SVG](../../svg/video-check.svg) · [Outline](../../outline/video-check.svg) |
+| 2858 | <img src="../preview/video-clock.svg" width="52" height="52" alt="video-clock"> | <img src="../preview-outline/video-clock.svg" width="52" height="52" alt="video-clock, nicht gefüllt"> | `video-clock`<br>[SVG](../../svg/video-clock.svg) · [Outline](../../outline/video-clock.svg) |
+| 2859 | <img src="../preview/video-cog.svg" width="52" height="52" alt="video-cog"> | <img src="../preview-outline/video-cog.svg" width="52" height="52" alt="video-cog, nicht gefüllt"> | `video-cog`<br>[SVG](../../svg/video-cog.svg) · [Outline](../../outline/video-cog.svg) |
+| 2860 | <img src="../preview/video-lock.svg" width="52" height="52" alt="video-lock"> | <img src="../preview-outline/video-lock.svg" width="52" height="52" alt="video-lock, nicht gefüllt"> | `video-lock`<br>[SVG](../../svg/video-lock.svg) · [Outline](../../outline/video-lock.svg) |
+| 2861 | <img src="../preview/video-minus.svg" width="52" height="52" alt="video-minus"> | <img src="../preview-outline/video-minus.svg" width="52" height="52" alt="video-minus, nicht gefüllt"> | `video-minus`<br>[SVG](../../svg/video-minus.svg) · [Outline](../../outline/video-minus.svg) |
+| 2862 | <img src="../preview/video-off.svg" width="52" height="52" alt="video-off"> | <img src="../preview-outline/video-off.svg" width="52" height="52" alt="video-off, nicht gefüllt"> | `video-off`<br>[SVG](../../svg/video-off.svg) · [Outline](../../outline/video-off.svg) |
+| 2863 | <img src="../preview/video-plus.svg" width="52" height="52" alt="video-plus"> | <img src="../preview-outline/video-plus.svg" width="52" height="52" alt="video-plus, nicht gefüllt"> | `video-plus`<br>[SVG](../../svg/video-plus.svg) · [Outline](../../outline/video-plus.svg) |
+| 2864 | <img src="../preview/video-sparkles.svg" width="52" height="52" alt="video-sparkles"> | <img src="../preview-outline/video-sparkles.svg" width="52" height="52" alt="video-sparkles, nicht gefüllt"> | `video-sparkles`<br>[SVG](../../svg/video-sparkles.svg) · [Outline](../../outline/video-sparkles.svg) |
+| 2865 | <img src="../preview/video-star.svg" width="52" height="52" alt="video-star"> | <img src="../preview-outline/video-star.svg" width="52" height="52" alt="video-star, nicht gefüllt"> | `video-star`<br>[SVG](../../svg/video-star.svg) · [Outline](../../outline/video-star.svg) |
+| 2866 | <img src="../preview/video-user.svg" width="52" height="52" alt="video-user"> | <img src="../preview-outline/video-user.svg" width="52" height="52" alt="video-user, nicht gefüllt"> | `video-user`<br>[SVG](../../svg/video-user.svg) · [Outline](../../outline/video-user.svg) |
+| 2867 | <img src="../preview/video-x.svg" width="52" height="52" alt="video-x"> | <img src="../preview-outline/video-x.svg" width="52" height="52" alt="video-x, nicht gefüllt"> | `video-x`<br>[SVG](../../svg/video-x.svg) · [Outline](../../outline/video-x.svg) |
+| 2868 | <img src="../preview/videotape.svg" width="52" height="52" alt="videotape"> | <img src="../preview-outline/videotape.svg" width="52" height="52" alt="videotape, nicht gefüllt"> | `videotape`<br>[SVG](../../svg/videotape.svg) · [Outline](../../outline/videotape.svg) |
+| 2869 | <img src="../preview/view.svg" width="52" height="52" alt="view"> | <img src="../preview-outline/view.svg" width="52" height="52" alt="view, nicht gefüllt"> | `view`<br>[SVG](../../svg/view.svg) · [Outline](../../outline/view.svg) |
+| 2870 | <img src="../preview/vinyl.svg" width="52" height="52" alt="vinyl"> | <img src="../preview-outline/vinyl.svg" width="52" height="52" alt="vinyl, nicht gefüllt"> | `vinyl`<br>[SVG](../../svg/vinyl.svg) · [Outline](../../outline/vinyl.svg) |
+| 2871 | <img src="../preview/virus.svg" width="52" height="52" alt="virus"> | <img src="../preview-outline/virus.svg" width="52" height="52" alt="virus, nicht gefüllt"> | `virus`<br>[SVG](../../svg/virus.svg) · [Outline](../../outline/virus.svg) |
+| 2872 | <img src="../preview/virus-off.svg" width="52" height="52" alt="virus-off"> | <img src="../preview-outline/virus-off.svg" width="52" height="52" alt="virus-off, nicht gefüllt"> | `virus-off`<br>[SVG](../../svg/virus-off.svg) · [Outline](../../outline/virus-off.svg) |
+| 2873 | <img src="../preview/voicemail.svg" width="52" height="52" alt="voicemail"> | <img src="../preview-outline/voicemail.svg" width="52" height="52" alt="voicemail, nicht gefüllt"> | `voicemail`<br>[SVG](../../svg/voicemail.svg) · [Outline](../../outline/voicemail.svg) |
+| 2874 | <img src="../preview/volcano.svg" width="52" height="52" alt="volcano"> | <img src="../preview-outline/volcano.svg" width="52" height="52" alt="volcano, nicht gefüllt"> | `volcano`<br>[SVG](../../svg/volcano.svg) · [Outline](../../outline/volcano.svg) |
+| 2875 | <img src="../preview/volleyball.svg" width="52" height="52" alt="volleyball"> | <img src="../preview-outline/volleyball.svg" width="52" height="52" alt="volleyball, nicht gefüllt"> | `volleyball`<br>[SVG](../../svg/volleyball.svg) · [Outline](../../outline/volleyball.svg) |
+| 2876 | <img src="../preview/volume.svg" width="52" height="52" alt="volume"> | <img src="../preview-outline/volume.svg" width="52" height="52" alt="volume, nicht gefüllt"> | `volume`<br>[SVG](../../svg/volume.svg) · [Outline](../../outline/volume.svg) |
+| 2877 | <img src="../preview/volume-1.svg" width="52" height="52" alt="volume-1"> | <img src="../preview-outline/volume-1.svg" width="52" height="52" alt="volume-1, nicht gefüllt"> | `volume-1`<br>[SVG](../../svg/volume-1.svg) · [Outline](../../outline/volume-1.svg) |
+| 2878 | <img src="../preview/volume-2.svg" width="52" height="52" alt="volume-2"> | <img src="../preview-outline/volume-2.svg" width="52" height="52" alt="volume-2, nicht gefüllt"> | `volume-2`<br>[SVG](../../svg/volume-2.svg) · [Outline](../../outline/volume-2.svg) |
+| 2879 | <img src="../preview/volume-off.svg" width="52" height="52" alt="volume-off"> | <img src="../preview-outline/volume-off.svg" width="52" height="52" alt="volume-off, nicht gefüllt"> | `volume-off`<br>[SVG](../../svg/volume-off.svg) · [Outline](../../outline/volume-off.svg) |
+| 2880 | <img src="../preview/volume-x.svg" width="52" height="52" alt="volume-x"> | <img src="../preview-outline/volume-x.svg" width="52" height="52" alt="volume-x, nicht gefüllt"> | `volume-x`<br>[SVG](../../svg/volume-x.svg) · [Outline](../../outline/volume-x.svg) |
+| 2881 | <img src="../preview/vote.svg" width="52" height="52" alt="vote"> | <img src="../preview-outline/vote.svg" width="52" height="52" alt="vote, nicht gefüllt"> | `vote`<br>[SVG](../../svg/vote.svg) · [Outline](../../outline/vote.svg) |
 
 [← U](u.md) · [Alle Buchstaben](../../ICONS.md) · [W →](w.md)

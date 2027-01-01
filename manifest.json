@@ -1,7 +1,7 @@
 {
  "name": "Kiesel",
  "slug": "kiesel-icons",
- "version": "1.3.1",
+ "version": "1.4.0",
  "generatedAt": "2026-12-30T00:53:10.149Z",
  "source": "https://github.com/lucide-icons/lucide",
  "lucideCommit": "2be8263e72a5ec3b8ca07b4b64ed5385a5a545b5",
@@ -61959,6 +61959,7 @@
   "four-dots",
   "message-minus",
   "music",
+  "notepad",
   "star-squircle",
   "zap-cards",
   "zap-contour",
@@ -66923,6 +66924,172 @@
    "tags": [
     "clipboard",
     "help"
+   ]
+  },
+  {
+   "name": "notepad-plus",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "add",
+    "new"
+   ]
+  },
+  {
+   "name": "notepad-check",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "done",
+    "ok"
+   ]
+  },
+  {
+   "name": "notepad-x",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "delete",
+    "cancel"
+   ]
+  },
+  {
+   "name": "notepad-pen",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "edit"
+   ]
+  },
+  {
+   "name": "notepad-star",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "favorite"
+   ]
+  },
+  {
+   "name": "notepad-heart",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "like",
+    "love"
+   ]
+  },
+  {
+   "name": "notepad-lock",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "secure",
+    "private"
+   ]
+  },
+  {
+   "name": "notepad-clock",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "time",
+    "recent"
+   ]
+  },
+  {
+   "name": "notepad-search",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "find"
+   ]
+  },
+  {
+   "name": "notepad-sparkles",
+   "category": "variants",
+   "tags": [
+    "notepad",
+    "ai",
+    "magic"
+   ]
+  },
+  {
+   "name": "notebook-plus",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "add",
+    "new"
+   ]
+  },
+  {
+   "name": "notebook-check",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "done",
+    "ok"
+   ]
+  },
+  {
+   "name": "notebook-x",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "delete",
+    "cancel"
+   ]
+  },
+  {
+   "name": "notebook-star",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "favorite"
+   ]
+  },
+  {
+   "name": "notebook-heart",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "like",
+    "love"
+   ]
+  },
+  {
+   "name": "notebook-lock",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "secure",
+    "private"
+   ]
+  },
+  {
+   "name": "notebook-clock",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "time",
+    "recent"
+   ]
+  },
+  {
+   "name": "notebook-search",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "find"
+   ]
+  },
+  {
+   "name": "notebook-sparkles",
+   "category": "variants",
+   "tags": [
+    "notebook",
+    "ai",
+    "magic"
    ]
   },
   {

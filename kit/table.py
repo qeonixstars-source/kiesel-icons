@@ -7,7 +7,7 @@ def main():
     for i in m['expansion']:info[i['name']]=([i['category']],i.get('tags') or [])
     rows=[]
     for f in sorted(os.listdir(f'{R}/svg')):
-        n=f[:-4];c,t=info.get(n,(['extras'],[]));d=re.search(r' d="([^"]+)"',open(f'{R}/svg/{f}').read())[1];rows.append([n,d,c,' '.join(t)])
+        n=f[:-4];c,t=info.get(n,(['extras'],[]));d=re.search(r' d="([^"]+)"',open(f'{R}/svg/{f}').read())[1];o=re.search(r' d="([^"]+)"',open(f'{R}/outline/{f}').read())[1];rows.append([n,d,c,' '.join(t),o])
     cats=sorted({c for r in rows for c in r[2]})
     html=T.replace('@@DATA@@',json.dumps(rows,separators=(',',':')).replace('</','<\\/')).replace('@@CATS@@',''.join(f'<option value="{c}">{c}</option>' for c in cats)).replace('@@N@@',str(len(rows))).replace('@@V@@',m['version'])
     open(f'{R}/icons.html','w').write(html);print('icons.html',len(rows),'icons',round(len(html)/1e6,1),'MB')
@@ -23,7 +23,7 @@ header{padding:calc(12px + env(safe-area-inset-top)) 16px 12px;display:grid;gap:
 .top{display:flex;align-items:center;gap:12px}h1{font-size:19px;margin:0;flex:1}
 #count{color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
 input,select,button{font:inherit;color:inherit;background:var(--box);border:0;border-radius:14px;height:44px;padding:0 14px;min-width:0}
-input{width:100%}.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input{width:100%}.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}#cat{grid-column:1/-1}
 #theme{width:44px;padding:0;display:grid;place-items:center}
 :focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 .row{display:grid;grid-template-columns:52px 56px minmax(0,1fr);align-items:center;gap:8px;padding:0 16px}
@@ -38,23 +38,22 @@ input{width:100%}.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 #none{padding:48px 24px;text-align:center;color:var(--dim)}
 #toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--fg);color:var(--bg);padding:12px 18px;border-radius:16px;opacity:0;pointer-events:none;transition:.18s;width:max-content;max-width:calc(100% - 32px);overflow-wrap:anywhere}
 #toast.on{opacity:1;transform:translate(-50%,0)}
-@media(min-width:800px){header{grid-template-columns:auto minmax(200px,1fr) 380px;align-items:center}.row{grid-template-columns:64px 72px minmax(0,1fr)}}
+@media(min-width:800px){header{grid-template-columns:auto minmax(180px,1fr) 540px;align-items:center}.opts{grid-template-columns:1fr 1fr 1fr}#cat{grid-column:auto}.row{grid-template-columns:64px 72px minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){#toast{transition:none}}
 </style></head><body>
 <header><div class="top"><h1>Kiesel Icons</h1><span id="count" aria-live="polite"></span><button id="theme" aria-label="Hell oder dunkel"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20a10 10 0 0 0 0-20ZM12 5v14a7 7 0 0 0 0-14Z"/></svg></button></div>
 <input id="q" type="search" placeholder="Suchen, z. B. bell oder folder star" aria-label="Icons suchen" autocomplete="off" autocapitalize="none" spellcheck="false">
-<div class="opts"><select id="cat" aria-label="Kategorie"><option value="">Alle Kategorien</option>@@CATS@@</select>
-<select id="mode" aria-label="Was beim Antippen kopiert wird"><option value="id">Kopiert: ID</option><option value="android">Kopiert: Android</option><option value="svg">Kopiert: SVG</option></select></div></header>
+<div class="opts"><select id="kind" aria-label="Gefüllt oder nicht gefüllt"><option value="1">Gefüllt</option><option value="4">Nicht gefüllt</option></select><select id="mode" aria-label="Was beim Antippen kopiert wird"><option value="id">Kopiert: ID</option><option value="android">Kopiert: Android</option><option value="svg">Kopiert: SVG</option></select><select id="cat" aria-label="Kategorie"><option value="">Alle Kategorien</option>@@CATS@@</select></div></header>
 <div class="row head"><span>Nr.</span><span>Icon</span><span>ID</span></div>
 <div id="scroll" tabindex="-1"><div id="space"></div><div id="none" hidden>Kein Icon gefunden. Die IDs und Suchwörter sind englisch.</div></div>
 <div id="toast" role="status"></div>
 <script>
 const D=@@DATA@@,H=72,$=i=>document.getElementById(i),S=$('scroll'),P=$('space');let L=[],a=-1,b=-1,tm;
-D.forEach((r,i)=>{r[4]=(r[0]+' '+r[0].replace(/-/g,' ')+' '+r[3]).toLowerCase();r[5]=i+1});
-const android=n=>'kiesel_'+n.replace(/-/g,'_');
-const svg=r=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="'+r[1]+'"/></svg>';
+D.forEach((r,i)=>{r[6]=(r[0]+' '+r[0].replace(/-/g,' ')+' '+r[3]).toLowerCase();r[5]=i+1});
+let K=1;const android=n=>(K===4?'kiesel_outline_':'kiesel_')+n.replace(/-/g,'_');
+const svg=r=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="'+r[K]+'"/></svg>';
 function filter(){const w=$('q').value.toLowerCase().trim().split(/\\s+/).filter(Boolean),c=$('cat').value;
- L=D.filter(r=>(!c||r[2].includes(c))&&w.every(x=>r[4].includes(x)));
+ L=D.filter(r=>(!c||r[2].includes(c))&&w.every(x=>r[6].includes(x)));
  if(w.length){const k=w.join('-'),s=r=>r[0]===k?0:r[0].startsWith(k)?1:w.every(x=>r[0].includes(x))?2:3;L=L.map(r=>[s(r),r]).sort((x,y)=>x[0]-y[0]||x[1][5]-y[1][5]).map(x=>x[1])}
  P.style.height=L.length*H+'px';$('none').hidden=L.length>0;$('count').textContent=L.length.toLocaleString('de')+(L.length===D.length?' Icons':' von '+D.length.toLocaleString('de'));S.scrollTop=0;a=b=-1;draw()}
 function draw(){const s=Math.max(0,Math.floor(S.scrollTop/H)-6),e=Math.min(L.length,Math.ceil((S.scrollTop+S.clientHeight)/H)+6);if(s===a&&e===b)return;a=s;b=e;const and=$('mode').value==='android';
@@ -62,7 +61,7 @@ function draw(){const s=Math.max(0,Math.floor(S.scrollTop/H)-6),e=Math.min(L.len
 function toast(t){$('toast').textContent=t;$('toast').classList.add('on');clearTimeout(tm);tm=setTimeout(()=>$('toast').classList.remove('on'),1600)}
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.append(x);x.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}x.remove();return ok}}
 P.addEventListener('click',async e=>{const k=e.target.closest('.row');if(!k)return;const r=L[k.dataset.i],o=$('mode').value,t=o==='svg'?svg(r):o==='android'?android(r[0]):r[0];toast(await copy(t)?(o==='svg'?'SVG kopiert: '+r[0]:'Kopiert: '+t):'Kopieren ging nicht: '+r[0])});
-S.addEventListener('scroll',draw,{passive:true});addEventListener('resize',()=>{a=-1;draw()});$('q').addEventListener('input',filter);$('cat').addEventListener('change',filter);$('mode').addEventListener('change',()=>{a=-1;draw()});
+S.addEventListener('scroll',draw,{passive:true});addEventListener('resize',()=>{a=-1;draw()});$('q').addEventListener('input',filter);$('cat').addEventListener('change',filter);$('kind').addEventListener('change',()=>{K=+$('kind').value;a=-1;draw()});$('mode').addEventListener('change',()=>{a=-1;draw()});
 $('theme').onclick=()=>document.documentElement.classList.toggle('light');
 filter();
 </script></body></html>

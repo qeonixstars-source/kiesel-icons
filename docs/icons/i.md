@@ -4,44 +4,44 @@
 
 [← H](h.md) · [Alle Buchstaben](../../ICONS.md) · [J →](j.md)
 
-| Nr. | Icon | ID |
-|---:|:---:|:---|
-| 1315 | <img src="../preview/ice-cream-bowl.svg" width="52" height="52" alt="ice-cream-bowl"> | [`ice-cream-bowl`](../../svg/ice-cream-bowl.svg) |
-| 1316 | <img src="../preview/ice-cream-cone.svg" width="52" height="52" alt="ice-cream-cone"> | [`ice-cream-cone`](../../svg/ice-cream-cone.svg) |
-| 1317 | <img src="../preview/ice-skate.svg" width="52" height="52" alt="ice-skate"> | [`ice-skate`](../../svg/ice-skate.svg) |
-| 1318 | <img src="../preview/id-card.svg" width="52" height="52" alt="id-card"> | [`id-card`](../../svg/id-card.svg) |
-| 1319 | <img src="../preview/id-card-lanyard.svg" width="52" height="52" alt="id-card-lanyard"> | [`id-card-lanyard`](../../svg/id-card-lanyard.svg) |
-| 1320 | <img src="../preview/image.svg" width="52" height="52" alt="image"> | [`image`](../../svg/image.svg) |
-| 1321 | <img src="../preview/image-check.svg" width="52" height="52" alt="image-check"> | [`image-check`](../../svg/image-check.svg) |
-| 1322 | <img src="../preview/image-clock.svg" width="52" height="52" alt="image-clock"> | [`image-clock`](../../svg/image-clock.svg) |
-| 1323 | <img src="../preview/image-cog.svg" width="52" height="52" alt="image-cog"> | [`image-cog`](../../svg/image-cog.svg) |
-| 1324 | <img src="../preview/image-down.svg" width="52" height="52" alt="image-down"> | [`image-down`](../../svg/image-down.svg) |
-| 1325 | <img src="../preview/image-exclamation-point.svg" width="52" height="52" alt="image-exclamation-point"> | [`image-exclamation-point`](../../svg/image-exclamation-point.svg) |
-| 1326 | <img src="../preview/image-heart.svg" width="52" height="52" alt="image-heart"> | [`image-heart`](../../svg/image-heart.svg) |
-| 1327 | <img src="../preview/image-lock.svg" width="52" height="52" alt="image-lock"> | [`image-lock`](../../svg/image-lock.svg) |
-| 1328 | <img src="../preview/image-minus.svg" width="52" height="52" alt="image-minus"> | [`image-minus`](../../svg/image-minus.svg) |
-| 1329 | <img src="../preview/image-off.svg" width="52" height="52" alt="image-off"> | [`image-off`](../../svg/image-off.svg) |
-| 1330 | <img src="../preview/image-pen.svg" width="52" height="52" alt="image-pen"> | [`image-pen`](../../svg/image-pen.svg) |
-| 1331 | <img src="../preview/image-play.svg" width="52" height="52" alt="image-play"> | [`image-play`](../../svg/image-play.svg) |
-| 1332 | <img src="../preview/image-plus.svg" width="52" height="52" alt="image-plus"> | [`image-plus`](../../svg/image-plus.svg) |
-| 1333 | <img src="../preview/image-search.svg" width="52" height="52" alt="image-search"> | [`image-search`](../../svg/image-search.svg) |
-| 1334 | <img src="../preview/image-sparkles.svg" width="52" height="52" alt="image-sparkles"> | [`image-sparkles`](../../svg/image-sparkles.svg) |
-| 1335 | <img src="../preview/image-star.svg" width="52" height="52" alt="image-star"> | [`image-star`](../../svg/image-star.svg) |
-| 1336 | <img src="../preview/image-up.svg" width="52" height="52" alt="image-up"> | [`image-up`](../../svg/image-up.svg) |
-| 1337 | <img src="../preview/image-upscale.svg" width="52" height="52" alt="image-upscale"> | [`image-upscale`](../../svg/image-upscale.svg) |
-| 1338 | <img src="../preview/image-user.svg" width="52" height="52" alt="image-user"> | [`image-user`](../../svg/image-user.svg) |
-| 1339 | <img src="../preview/image-x.svg" width="52" height="52" alt="image-x"> | [`image-x`](../../svg/image-x.svg) |
-| 1340 | <img src="../preview/images.svg" width="52" height="52" alt="images"> | [`images`](../../svg/images.svg) |
-| 1341 | <img src="../preview/import.svg" width="52" height="52" alt="import"> | [`import`](../../svg/import.svg) |
-| 1342 | <img src="../preview/inbox.svg" width="52" height="52" alt="inbox"> | [`inbox`](../../svg/inbox.svg) |
-| 1343 | <img src="../preview/indian-rupee.svg" width="52" height="52" alt="indian-rupee"> | [`indian-rupee`](../../svg/indian-rupee.svg) |
-| 1344 | <img src="../preview/infinity.svg" width="52" height="52" alt="infinity"> | [`infinity`](../../svg/infinity.svg) |
-| 1345 | <img src="../preview/info.svg" width="52" height="52" alt="info"> | [`info`](../../svg/info.svg) |
-| 1346 | <img src="../preview/inspection-panel.svg" width="52" height="52" alt="inspection-panel"> | [`inspection-panel`](../../svg/inspection-panel.svg) |
-| 1347 | <img src="../preview/island.svg" width="52" height="52" alt="island"> | [`island`](../../svg/island.svg) |
-| 1348 | <img src="../preview/italic.svg" width="52" height="52" alt="italic"> | [`italic`](../../svg/italic.svg) |
-| 1349 | <img src="../preview/iteration-ccw.svg" width="52" height="52" alt="iteration-ccw"> | [`iteration-ccw`](../../svg/iteration-ccw.svg) |
-| 1350 | <img src="../preview/iteration-cw.svg" width="52" height="52" alt="iteration-cw"> | [`iteration-cw`](../../svg/iteration-cw.svg) |
-| 1351 | <img src="../preview/iv-bag.svg" width="52" height="52" alt="iv-bag"> | [`iv-bag`](../../svg/iv-bag.svg) |
+| Nr. | Gefüllt | Nicht gefüllt | ID |
+|---:|:---:|:---:|:---|
+| 1315 | <img src="../preview/ice-cream-bowl.svg" width="52" height="52" alt="ice-cream-bowl"> | <img src="../preview-outline/ice-cream-bowl.svg" width="52" height="52" alt="ice-cream-bowl, nicht gefüllt"> | `ice-cream-bowl`<br>[SVG](../../svg/ice-cream-bowl.svg) · [Outline](../../outline/ice-cream-bowl.svg) |
+| 1316 | <img src="../preview/ice-cream-cone.svg" width="52" height="52" alt="ice-cream-cone"> | <img src="../preview-outline/ice-cream-cone.svg" width="52" height="52" alt="ice-cream-cone, nicht gefüllt"> | `ice-cream-cone`<br>[SVG](../../svg/ice-cream-cone.svg) · [Outline](../../outline/ice-cream-cone.svg) |
+| 1317 | <img src="../preview/ice-skate.svg" width="52" height="52" alt="ice-skate"> | <img src="../preview-outline/ice-skate.svg" width="52" height="52" alt="ice-skate, nicht gefüllt"> | `ice-skate`<br>[SVG](../../svg/ice-skate.svg) · [Outline](../../outline/ice-skate.svg) |
+| 1318 | <img src="../preview/id-card.svg" width="52" height="52" alt="id-card"> | <img src="../preview-outline/id-card.svg" width="52" height="52" alt="id-card, nicht gefüllt"> | `id-card`<br>[SVG](../../svg/id-card.svg) · [Outline](../../outline/id-card.svg) |
+| 1319 | <img src="../preview/id-card-lanyard.svg" width="52" height="52" alt="id-card-lanyard"> | <img src="../preview-outline/id-card-lanyard.svg" width="52" height="52" alt="id-card-lanyard, nicht gefüllt"> | `id-card-lanyard`<br>[SVG](../../svg/id-card-lanyard.svg) · [Outline](../../outline/id-card-lanyard.svg) |
+| 1320 | <img src="../preview/image.svg" width="52" height="52" alt="image"> | <img src="../preview-outline/image.svg" width="52" height="52" alt="image, nicht gefüllt"> | `image`<br>[SVG](../../svg/image.svg) · [Outline](../../outline/image.svg) |
+| 1321 | <img src="../preview/image-check.svg" width="52" height="52" alt="image-check"> | <img src="../preview-outline/image-check.svg" width="52" height="52" alt="image-check, nicht gefüllt"> | `image-check`<br>[SVG](../../svg/image-check.svg) · [Outline](../../outline/image-check.svg) |
+| 1322 | <img src="../preview/image-clock.svg" width="52" height="52" alt="image-clock"> | <img src="../preview-outline/image-clock.svg" width="52" height="52" alt="image-clock, nicht gefüllt"> | `image-clock`<br>[SVG](../../svg/image-clock.svg) · [Outline](../../outline/image-clock.svg) |
+| 1323 | <img src="../preview/image-cog.svg" width="52" height="52" alt="image-cog"> | <img src="../preview-outline/image-cog.svg" width="52" height="52" alt="image-cog, nicht gefüllt"> | `image-cog`<br>[SVG](../../svg/image-cog.svg) · [Outline](../../outline/image-cog.svg) |
+| 1324 | <img src="../preview/image-down.svg" width="52" height="52" alt="image-down"> | <img src="../preview-outline/image-down.svg" width="52" height="52" alt="image-down, nicht gefüllt"> | `image-down`<br>[SVG](../../svg/image-down.svg) · [Outline](../../outline/image-down.svg) |
+| 1325 | <img src="../preview/image-exclamation-point.svg" width="52" height="52" alt="image-exclamation-point"> | <img src="../preview-outline/image-exclamation-point.svg" width="52" height="52" alt="image-exclamation-point, nicht gefüllt"> | `image-exclamation-point`<br>[SVG](../../svg/image-exclamation-point.svg) · [Outline](../../outline/image-exclamation-point.svg) |
+| 1326 | <img src="../preview/image-heart.svg" width="52" height="52" alt="image-heart"> | <img src="../preview-outline/image-heart.svg" width="52" height="52" alt="image-heart, nicht gefüllt"> | `image-heart`<br>[SVG](../../svg/image-heart.svg) · [Outline](../../outline/image-heart.svg) |
+| 1327 | <img src="../preview/image-lock.svg" width="52" height="52" alt="image-lock"> | <img src="../preview-outline/image-lock.svg" width="52" height="52" alt="image-lock, nicht gefüllt"> | `image-lock`<br>[SVG](../../svg/image-lock.svg) · [Outline](../../outline/image-lock.svg) |
+| 1328 | <img src="../preview/image-minus.svg" width="52" height="52" alt="image-minus"> | <img src="../preview-outline/image-minus.svg" width="52" height="52" alt="image-minus, nicht gefüllt"> | `image-minus`<br>[SVG](../../svg/image-minus.svg) · [Outline](../../outline/image-minus.svg) |
+| 1329 | <img src="../preview/image-off.svg" width="52" height="52" alt="image-off"> | <img src="../preview-outline/image-off.svg" width="52" height="52" alt="image-off, nicht gefüllt"> | `image-off`<br>[SVG](../../svg/image-off.svg) · [Outline](../../outline/image-off.svg) |
+| 1330 | <img src="../preview/image-pen.svg" width="52" height="52" alt="image-pen"> | <img src="../preview-outline/image-pen.svg" width="52" height="52" alt="image-pen, nicht gefüllt"> | `image-pen`<br>[SVG](../../svg/image-pen.svg) · [Outline](../../outline/image-pen.svg) |
+| 1331 | <img src="../preview/image-play.svg" width="52" height="52" alt="image-play"> | <img src="../preview-outline/image-play.svg" width="52" height="52" alt="image-play, nicht gefüllt"> | `image-play`<br>[SVG](../../svg/image-play.svg) · [Outline](../../outline/image-play.svg) |
+| 1332 | <img src="../preview/image-plus.svg" width="52" height="52" alt="image-plus"> | <img src="../preview-outline/image-plus.svg" width="52" height="52" alt="image-plus, nicht gefüllt"> | `image-plus`<br>[SVG](../../svg/image-plus.svg) · [Outline](../../outline/image-plus.svg) |
+| 1333 | <img src="../preview/image-search.svg" width="52" height="52" alt="image-search"> | <img src="../preview-outline/image-search.svg" width="52" height="52" alt="image-search, nicht gefüllt"> | `image-search`<br>[SVG](../../svg/image-search.svg) · [Outline](../../outline/image-search.svg) |
+| 1334 | <img src="../preview/image-sparkles.svg" width="52" height="52" alt="image-sparkles"> | <img src="../preview-outline/image-sparkles.svg" width="52" height="52" alt="image-sparkles, nicht gefüllt"> | `image-sparkles`<br>[SVG](../../svg/image-sparkles.svg) · [Outline](../../outline/image-sparkles.svg) |
+| 1335 | <img src="../preview/image-star.svg" width="52" height="52" alt="image-star"> | <img src="../preview-outline/image-star.svg" width="52" height="52" alt="image-star, nicht gefüllt"> | `image-star`<br>[SVG](../../svg/image-star.svg) · [Outline](../../outline/image-star.svg) |
+| 1336 | <img src="../preview/image-up.svg" width="52" height="52" alt="image-up"> | <img src="../preview-outline/image-up.svg" width="52" height="52" alt="image-up, nicht gefüllt"> | `image-up`<br>[SVG](../../svg/image-up.svg) · [Outline](../../outline/image-up.svg) |
+| 1337 | <img src="../preview/image-upscale.svg" width="52" height="52" alt="image-upscale"> | <img src="../preview-outline/image-upscale.svg" width="52" height="52" alt="image-upscale, nicht gefüllt"> | `image-upscale`<br>[SVG](../../svg/image-upscale.svg) · [Outline](../../outline/image-upscale.svg) |
+| 1338 | <img src="../preview/image-user.svg" width="52" height="52" alt="image-user"> | <img src="../preview-outline/image-user.svg" width="52" height="52" alt="image-user, nicht gefüllt"> | `image-user`<br>[SVG](../../svg/image-user.svg) · [Outline](../../outline/image-user.svg) |
+| 1339 | <img src="../preview/image-x.svg" width="52" height="52" alt="image-x"> | <img src="../preview-outline/image-x.svg" width="52" height="52" alt="image-x, nicht gefüllt"> | `image-x`<br>[SVG](../../svg/image-x.svg) · [Outline](../../outline/image-x.svg) |
+| 1340 | <img src="../preview/images.svg" width="52" height="52" alt="images"> | <img src="../preview-outline/images.svg" width="52" height="52" alt="images, nicht gefüllt"> | `images`<br>[SVG](../../svg/images.svg) · [Outline](../../outline/images.svg) |
+| 1341 | <img src="../preview/import.svg" width="52" height="52" alt="import"> | <img src="../preview-outline/import.svg" width="52" height="52" alt="import, nicht gefüllt"> | `import`<br>[SVG](../../svg/import.svg) · [Outline](../../outline/import.svg) |
+| 1342 | <img src="../preview/inbox.svg" width="52" height="52" alt="inbox"> | <img src="../preview-outline/inbox.svg" width="52" height="52" alt="inbox, nicht gefüllt"> | `inbox`<br>[SVG](../../svg/inbox.svg) · [Outline](../../outline/inbox.svg) |
+| 1343 | <img src="../preview/indian-rupee.svg" width="52" height="52" alt="indian-rupee"> | <img src="../preview-outline/indian-rupee.svg" width="52" height="52" alt="indian-rupee, nicht gefüllt"> | `indian-rupee`<br>[SVG](../../svg/indian-rupee.svg) · [Outline](../../outline/indian-rupee.svg) |
+| 1344 | <img src="../preview/infinity.svg" width="52" height="52" alt="infinity"> | <img src="../preview-outline/infinity.svg" width="52" height="52" alt="infinity, nicht gefüllt"> | `infinity`<br>[SVG](../../svg/infinity.svg) · [Outline](../../outline/infinity.svg) |
+| 1345 | <img src="../preview/info.svg" width="52" height="52" alt="info"> | <img src="../preview-outline/info.svg" width="52" height="52" alt="info, nicht gefüllt"> | `info`<br>[SVG](../../svg/info.svg) · [Outline](../../outline/info.svg) |
+| 1346 | <img src="../preview/inspection-panel.svg" width="52" height="52" alt="inspection-panel"> | <img src="../preview-outline/inspection-panel.svg" width="52" height="52" alt="inspection-panel, nicht gefüllt"> | `inspection-panel`<br>[SVG](../../svg/inspection-panel.svg) · [Outline](../../outline/inspection-panel.svg) |
+| 1347 | <img src="../preview/island.svg" width="52" height="52" alt="island"> | <img src="../preview-outline/island.svg" width="52" height="52" alt="island, nicht gefüllt"> | `island`<br>[SVG](../../svg/island.svg) · [Outline](../../outline/island.svg) |
+| 1348 | <img src="../preview/italic.svg" width="52" height="52" alt="italic"> | <img src="../preview-outline/italic.svg" width="52" height="52" alt="italic, nicht gefüllt"> | `italic`<br>[SVG](../../svg/italic.svg) · [Outline](../../outline/italic.svg) |
+| 1349 | <img src="../preview/iteration-ccw.svg" width="52" height="52" alt="iteration-ccw"> | <img src="../preview-outline/iteration-ccw.svg" width="52" height="52" alt="iteration-ccw, nicht gefüllt"> | `iteration-ccw`<br>[SVG](../../svg/iteration-ccw.svg) · [Outline](../../outline/iteration-ccw.svg) |
+| 1350 | <img src="../preview/iteration-cw.svg" width="52" height="52" alt="iteration-cw"> | <img src="../preview-outline/iteration-cw.svg" width="52" height="52" alt="iteration-cw, nicht gefüllt"> | `iteration-cw`<br>[SVG](../../svg/iteration-cw.svg) · [Outline](../../outline/iteration-cw.svg) |
+| 1351 | <img src="../preview/iv-bag.svg" width="52" height="52" alt="iv-bag"> | <img src="../preview-outline/iv-bag.svg" width="52" height="52" alt="iv-bag, nicht gefüllt"> | `iv-bag`<br>[SVG](../../svg/iv-bag.svg) · [Outline](../../outline/iv-bag.svg) |
 
 [← H](h.md) · [Alle Buchstaben](../../ICONS.md) · [J →](j.md)

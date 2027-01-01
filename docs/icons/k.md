@@ -4,28 +4,28 @@
 
 [← J](j.md) · [Alle Buchstaben](../../ICONS.md) · [L →](l.md)
 
-| Nr. | Icon | ID |
-|---:|:---:|:---|
-| 1356 | <img src="../preview/kanban.svg" width="52" height="52" alt="kanban"> | [`kanban`](../../svg/kanban.svg) |
-| 1357 | <img src="../preview/karaoke.svg" width="52" height="52" alt="karaoke"> | [`karaoke`](../../svg/karaoke.svg) |
-| 1358 | <img src="../preview/kayak.svg" width="52" height="52" alt="kayak"> | [`kayak`](../../svg/kayak.svg) |
-| 1359 | <img src="../preview/kazakh-tenge.svg" width="52" height="52" alt="kazakh-tenge"> | [`kazakh-tenge`](../../svg/kazakh-tenge.svg) |
-| 1360 | <img src="../preview/kettle.svg" width="52" height="52" alt="kettle"> | [`kettle`](../../svg/kettle.svg) |
-| 1361 | <img src="../preview/key.svg" width="52" height="52" alt="key"> | [`key`](../../svg/key.svg) |
-| 1362 | <img src="../preview/key-round.svg" width="52" height="52" alt="key-round"> | [`key-round`](../../svg/key-round.svg) |
-| 1363 | <img src="../preview/key-round-check.svg" width="52" height="52" alt="key-round-check"> | [`key-round-check`](../../svg/key-round-check.svg) |
-| 1364 | <img src="../preview/key-round-cog.svg" width="52" height="52" alt="key-round-cog"> | [`key-round-cog`](../../svg/key-round-cog.svg) |
-| 1365 | <img src="../preview/key-round-off.svg" width="52" height="52" alt="key-round-off"> | [`key-round-off`](../../svg/key-round-off.svg) |
-| 1366 | <img src="../preview/key-round-plus.svg" width="52" height="52" alt="key-round-plus"> | [`key-round-plus`](../../svg/key-round-plus.svg) |
-| 1367 | <img src="../preview/key-round-x.svg" width="52" height="52" alt="key-round-x"> | [`key-round-x`](../../svg/key-round-x.svg) |
-| 1368 | <img src="../preview/key-square.svg" width="52" height="52" alt="key-square"> | [`key-square`](../../svg/key-square.svg) |
-| 1369 | <img src="../preview/keyboard.svg" width="52" height="52" alt="keyboard"> | [`keyboard`](../../svg/keyboard.svg) |
-| 1370 | <img src="../preview/keyboard-check.svg" width="52" height="52" alt="keyboard-check"> | [`keyboard-check`](../../svg/keyboard-check.svg) |
-| 1371 | <img src="../preview/keyboard-cog.svg" width="52" height="52" alt="keyboard-cog"> | [`keyboard-cog`](../../svg/keyboard-cog.svg) |
-| 1372 | <img src="../preview/keyboard-music.svg" width="52" height="52" alt="keyboard-music"> | [`keyboard-music`](../../svg/keyboard-music.svg) |
-| 1373 | <img src="../preview/keyboard-off.svg" width="52" height="52" alt="keyboard-off"> | [`keyboard-off`](../../svg/keyboard-off.svg) |
-| 1374 | <img src="../preview/keyboard-plus.svg" width="52" height="52" alt="keyboard-plus"> | [`keyboard-plus`](../../svg/keyboard-plus.svg) |
-| 1375 | <img src="../preview/keyboard-x.svg" width="52" height="52" alt="keyboard-x"> | [`keyboard-x`](../../svg/keyboard-x.svg) |
-| 1376 | <img src="../preview/koala.svg" width="52" height="52" alt="koala"> | [`koala`](../../svg/koala.svg) |
+| Nr. | Gefüllt | Nicht gefüllt | ID |
+|---:|:---:|:---:|:---|
+| 1356 | <img src="../preview/kanban.svg" width="52" height="52" alt="kanban"> | <img src="../preview-outline/kanban.svg" width="52" height="52" alt="kanban, nicht gefüllt"> | `kanban`<br>[SVG](../../svg/kanban.svg) · [Outline](../../outline/kanban.svg) |
+| 1357 | <img src="../preview/karaoke.svg" width="52" height="52" alt="karaoke"> | <img src="../preview-outline/karaoke.svg" width="52" height="52" alt="karaoke, nicht gefüllt"> | `karaoke`<br>[SVG](../../svg/karaoke.svg) · [Outline](../../outline/karaoke.svg) |
+| 1358 | <img src="../preview/kayak.svg" width="52" height="52" alt="kayak"> | <img src="../preview-outline/kayak.svg" width="52" height="52" alt="kayak, nicht gefüllt"> | `kayak`<br>[SVG](../../svg/kayak.svg) · [Outline](../../outline/kayak.svg) |
+| 1359 | <img src="../preview/kazakh-tenge.svg" width="52" height="52" alt="kazakh-tenge"> | <img src="../preview-outline/kazakh-tenge.svg" width="52" height="52" alt="kazakh-tenge, nicht gefüllt"> | `kazakh-tenge`<br>[SVG](../../svg/kazakh-tenge.svg) · [Outline](../../outline/kazakh-tenge.svg) |
+| 1360 | <img src="../preview/kettle.svg" width="52" height="52" alt="kettle"> | <img src="../preview-outline/kettle.svg" width="52" height="52" alt="kettle, nicht gefüllt"> | `kettle`<br>[SVG](../../svg/kettle.svg) · [Outline](../../outline/kettle.svg) |
+| 1361 | <img src="../preview/key.svg" width="52" height="52" alt="key"> | <img src="../preview-outline/key.svg" width="52" height="52" alt="key, nicht gefüllt"> | `key`<br>[SVG](../../svg/key.svg) · [Outline](../../outline/key.svg) |
+| 1362 | <img src="../preview/key-round.svg" width="52" height="52" alt="key-round"> | <img src="../preview-outline/key-round.svg" width="52" height="52" alt="key-round, nicht gefüllt"> | `key-round`<br>[SVG](../../svg/key-round.svg) · [Outline](../../outline/key-round.svg) |
+| 1363 | <img src="../preview/key-round-check.svg" width="52" height="52" alt="key-round-check"> | <img src="../preview-outline/key-round-check.svg" width="52" height="52" alt="key-round-check, nicht gefüllt"> | `key-round-check`<br>[SVG](../../svg/key-round-check.svg) · [Outline](../../outline/key-round-check.svg) |
+| 1364 | <img src="../preview/key-round-cog.svg" width="52" height="52" alt="key-round-cog"> | <img src="../preview-outline/key-round-cog.svg" width="52" height="52" alt="key-round-cog, nicht gefüllt"> | `key-round-cog`<br>[SVG](../../svg/key-round-cog.svg) · [Outline](../../outline/key-round-cog.svg) |
+| 1365 | <img src="../preview/key-round-off.svg" width="52" height="52" alt="key-round-off"> | <img src="../preview-outline/key-round-off.svg" width="52" height="52" alt="key-round-off, nicht gefüllt"> | `key-round-off`<br>[SVG](../../svg/key-round-off.svg) · [Outline](../../outline/key-round-off.svg) |
+| 1366 | <img src="../preview/key-round-plus.svg" width="52" height="52" alt="key-round-plus"> | <img src="../preview-outline/key-round-plus.svg" width="52" height="52" alt="key-round-plus, nicht gefüllt"> | `key-round-plus`<br>[SVG](../../svg/key-round-plus.svg) · [Outline](../../outline/key-round-plus.svg) |
+| 1367 | <img src="../preview/key-round-x.svg" width="52" height="52" alt="key-round-x"> | <img src="../preview-outline/key-round-x.svg" width="52" height="52" alt="key-round-x, nicht gefüllt"> | `key-round-x`<br>[SVG](../../svg/key-round-x.svg) · [Outline](../../outline/key-round-x.svg) |
+| 1368 | <img src="../preview/key-square.svg" width="52" height="52" alt="key-square"> | <img src="../preview-outline/key-square.svg" width="52" height="52" alt="key-square, nicht gefüllt"> | `key-square`<br>[SVG](../../svg/key-square.svg) · [Outline](../../outline/key-square.svg) |
+| 1369 | <img src="../preview/keyboard.svg" width="52" height="52" alt="keyboard"> | <img src="../preview-outline/keyboard.svg" width="52" height="52" alt="keyboard, nicht gefüllt"> | `keyboard`<br>[SVG](../../svg/keyboard.svg) · [Outline](../../outline/keyboard.svg) |
+| 1370 | <img src="../preview/keyboard-check.svg" width="52" height="52" alt="keyboard-check"> | <img src="../preview-outline/keyboard-check.svg" width="52" height="52" alt="keyboard-check, nicht gefüllt"> | `keyboard-check`<br>[SVG](../../svg/keyboard-check.svg) · [Outline](../../outline/keyboard-check.svg) |
+| 1371 | <img src="../preview/keyboard-cog.svg" width="52" height="52" alt="keyboard-cog"> | <img src="../preview-outline/keyboard-cog.svg" width="52" height="52" alt="keyboard-cog, nicht gefüllt"> | `keyboard-cog`<br>[SVG](../../svg/keyboard-cog.svg) · [Outline](../../outline/keyboard-cog.svg) |
+| 1372 | <img src="../preview/keyboard-music.svg" width="52" height="52" alt="keyboard-music"> | <img src="../preview-outline/keyboard-music.svg" width="52" height="52" alt="keyboard-music, nicht gefüllt"> | `keyboard-music`<br>[SVG](../../svg/keyboard-music.svg) · [Outline](../../outline/keyboard-music.svg) |
+| 1373 | <img src="../preview/keyboard-off.svg" width="52" height="52" alt="keyboard-off"> | <img src="../preview-outline/keyboard-off.svg" width="52" height="52" alt="keyboard-off, nicht gefüllt"> | `keyboard-off`<br>[SVG](../../svg/keyboard-off.svg) · [Outline](../../outline/keyboard-off.svg) |
+| 1374 | <img src="../preview/keyboard-plus.svg" width="52" height="52" alt="keyboard-plus"> | <img src="../preview-outline/keyboard-plus.svg" width="52" height="52" alt="keyboard-plus, nicht gefüllt"> | `keyboard-plus`<br>[SVG](../../svg/keyboard-plus.svg) · [Outline](../../outline/keyboard-plus.svg) |
+| 1375 | <img src="../preview/keyboard-x.svg" width="52" height="52" alt="keyboard-x"> | <img src="../preview-outline/keyboard-x.svg" width="52" height="52" alt="keyboard-x, nicht gefüllt"> | `keyboard-x`<br>[SVG](../../svg/keyboard-x.svg) · [Outline](../../outline/keyboard-x.svg) |
+| 1376 | <img src="../preview/koala.svg" width="52" height="52" alt="koala"> | <img src="../preview-outline/koala.svg" width="52" height="52" alt="koala, nicht gefüllt"> | `koala`<br>[SVG](../../svg/koala.svg) · [Outline](../../outline/koala.svg) |
 
 [← J](j.md) · [Alle Buchstaben](../../ICONS.md) · [L →](l.md)

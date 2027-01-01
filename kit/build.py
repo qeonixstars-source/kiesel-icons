@@ -42,6 +42,7 @@ def auto(n,ls=None,**k):
     ls=ls or lines(n);st=bool(STROKE.match(n)) and n not in FILLOK
     if n in WHEEL:k['wheels']=True
     if n in('sofa','armchair','spade','store','scan-box','car','salad'):k['join']=False
+    if MODE['on'] and (st or n in HEAVY or n.startswith('person')):return stroke(ls,2.05)
     k.setdefault('small',0 if LET.search(n) else 9.6);k.setdefault('fill',not st);k.setdefault('cw',2.05)
     g=solidify(ls,**k)
     if n.startswith('person'):return U(stroke([l for l in ls if not closed(l)],2.7),*[Polygon(l.coords).buffer(1.05,quad_segs=Q) for l in ls if closed(l)]) if n not in('person-cycling','person-ellipse') else g
@@ -64,12 +65,15 @@ def fam(n,b):
     if miss<=2.0 and not own:return auto(n)
     d=details(n,b)
     if not d:return None
-    B=raw(b)
+    B=raw(b) if not MODE['on'] else LINEBASE(b)
     if miss>2.0:
-        if b in PLAIN:B=cen(PLAIN[b],*bb(lb))
+        if b in PLAIN:B=cen(HOLLOW(PLAIN[b]) if MODE['on'] else PLAIN[b],*bb(lb))
+        if MODE['on']:
+            MODE['on']=False;g=badge_glyph(n,b,d);MODE['on']=True;return U(bite(B,g,1.35,.3),g)
         g=badge_glyph(n,b,d);return U(bite(B,g,1.35),g)
     if b in BODY:
         g=badge_glyph(n,b,d);x,y=BODY[b];bw=g.bounds;s=min(1,11/(bw[2]-bw[0]),(10.2 if b=='book' else 11)/(bw[3]-bw[1]))
+        if MODE['on']:return U(B,cen(sc(g,s*.84),x+.3,y+.1))
         return soft(B.difference(cen(sc(g,s),x,y)),.25,0)
     if b in WIN:
         g=solidify(d,small=9.6);x0,y0,x1,y1=g.bounds;hole=max((Polygon(h) for p in parts(B) for h in p.interiors),key=lambda q:q.area);hx0,hy0,hx1,hy1=hole.bounds
@@ -102,6 +106,8 @@ def closers(n):
         k=solidify(mark);g=U(bite(g,k,1.35),k)
     return g
 CL=set()
+LINEBASE=HOLLOW=None   # set by outline.py
+OUTLINE={}        # hand drawn not filled variants
 WHEEL=set('ambulance baggage-claim bus car caravan car-plug car-zap forklift luggage trailer truck truck-electric van tractor moped'.split())
 HEAVY=set('dog drum helicopter hop fish shrimp ferris-wheel drafting-compass balcony anchor land-plot hiking-stick bridge chart-radar atom candy backpack blinds chart-network dna medal luggage signpost-big telescope tower-control vector-polygon vector-square waypoints tent-tree train-track person-arms-spread ship-wheel satellite scissors-line-dashed ribbon package-open microscope lighthouse radio-tower brain broccoli cigarette croissant cupcake baggage-claim binoculars chess-queen citrus drill fence flower-2 hockey-stick solar-panel spray-can tic-tac-toe watch trophy tractor salad rose graph-star- link- tally-5 cable-car'.split())
 def special(n):

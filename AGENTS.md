@@ -1,6 +1,6 @@
 # Instructions for AI agents (Claude, Antigravity, others)
 
-Kiesel is a solid, soft icon set on a 24x24 grid. Every file in `svg/`, `android/`, `lists/`, `png/` `docs/` and the files `icons.html` and `ICONS.md` is GENERATED. Never edit those by hand: change the Python source in `kit/` and rebuild.
+Kiesel is a solid, soft icon set on a 24x24 grid. Every file in `svg/`, `outline/`, `android/`, `android-outline/`, `lists/`, `png/` `docs/` and the files `icons.html` and `ICONS.md` is GENERATED. Never edit those by hand: change the Python source in `kit/` and rebuild.
 
 ## Build
 ```
@@ -18,6 +18,8 @@ python3 kit/show.py bell sparkle        # writes preview.png to look at single i
 | `ext.py` | badge glyphs (`g_plus`, `g_star`, `g_spark` ...), folders, users, images |
 | `engine.py`, `build.py` | rules that turn a Lucide icon from `vendor/lucide` into a Kiesel shape |
 | `over.py`, `align.py`, `simple.py` | hand-drawn corrections in the dict `OV` |
+| `fresh.py` | letter A (`AA`), notebook, notepad and hand-drawn not filled versions in the dict `OUTLINE` |
+| `outline.py` | `variant(name)`: the not filled version of any icon, built automatically unless `OUTLINE` has one |
 | `new.py` | icons that do not exist in Lucide: `add(category, name, tags, geometry)`; badge variants in the table `MX` |
 | `pack.py` | export and checks |
 | `table.py`, `browse.py` | build `icons.html` and the tables in `ICONS.md` / `docs/`, run at the end of `pack.py` |
@@ -25,7 +27,7 @@ python3 kit/show.py bell sparkle        # writes preview.png to look at single i
 To fix an icon, set `OV['name'] = geometry` at the end of `align.py`. To add one, call `add(...)` in `new.py` above the line `HAND=len(N)`.
 
 ## Style rules
-1. Solid shapes, few parts, ideally one clear cut per icon. No outline look.
+1. `svg/`: solid shapes, few parts, ideally one clear cut per icon. `outline/`: same shape as a line of about 1.95 (1.55 for slim parts); small badges stay solid.
 2. Soft corners; containers are squircles (`box`), not plain rounded rectangles.
 3. Details are real transparent cut-outs, about 1.9-2.4 wide. Free-standing bars are 2-3 wide.
 4. Small corner symbols get a negative outline that follows their shape (`place_badge`, `halo`), never a round bite.

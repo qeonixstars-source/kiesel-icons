@@ -3,7 +3,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import cairosvg,numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from build import *
-import over,new,io,json,os,re
+import over,new,outline,io,json,os,re
 R=os.path.abspath('..');PNG=f'{R}/png';TODO=json.load(open('todo.json'))
 m=json.load(open('../manifest.json'))
 NAMES=sorted(set(TODO)|set(O)|{'file-plus'}|set(new.N))
@@ -11,7 +11,10 @@ def geo(n):
     if n in new.N:return new.N[n][2]
     return center(raw(n)) if (n in TODO or n=='file-plus') else O[n]
 def one(n):
-    g=geo(n);t=svg(g);e=[];open(f'{R}/svg/{n}.svg','w').write(t)
+    a=export(n,geo(n),'svg','android','kiesel_');b=export(n,outline.variant(n,new),'outline','android-outline','kiesel_outline_')
+    return n,a[1],a[2]+['outline '+e for e in b[2]],b[1]
+def export(n,g,DS,DA,PRE):
+    t=svg(g);e=[];open(f'{R}/{DS}/{n}.svg','w').write(t)
     im=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=t.encode(),output_width=768,output_height=768))).split()[3];b=np.array(im)>127
     ys,xs=np.where(b);k=32
     if min(xs.min(),ys.min())/k<.95 or (max(xs.max(),ys.max())+1)/k>23.05:e.append('live')
@@ -24,23 +27,23 @@ def one(n):
     if df:e.append(f'curve {df}')
     if re.search(r'stroke|opacity|nan|#',t):e.append('structure')
     d_=re.search(r' d="([^"]+)"',t)[1]
-    open(f'{R}/android/kiesel_{n.replace("-","_")}.xml','w').write(f'<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">\n    <path android:fillColor="#FF000000" android:fillType="evenOdd" android:pathData="{d_}"/>\n</vector>\n')
+    open(f'{R}/{DA}/{PRE}{n.replace("-","_")}.xml','w').write(f'<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">\n    <path android:fillColor="#FF000000" android:fillType="evenOdd" android:pathData="{d_}"/>\n</vector>\n')
     for s in(24,48,96):
         A=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=t.encode(),output_width=s,output_height=s))).split()[3]
-        for col,v in(('white',255),('black',0)):Image.merge('LA',(Image.new('L',(s,s),v),A)).save(f'{PNG}/{col}/{s}/{n}.png',optimize=True)
+        for col,v in(('white',255),('black',0)):Image.merge('LA',(Image.new('L',(s,s),v),A)).save(f'{PNG}/{"" if DS=="svg" else "outline-"}{col}/{s}/{n}.png',optimize=True)
     return n,t,e
 if __name__=='__main__':
-    for d in('svg','android','lists','png'):shutil.rmtree(f'{R}/{d}',ignore_errors=True);os.makedirs(f'{R}/{d}')
-    for col in('white','black'):
+    for d in('svg','android','outline','android-outline','lists','png'):shutil.rmtree(f'{R}/{d}',ignore_errors=True);os.makedirs(f'{R}/{d}')
+    for col in('white','black','outline-white','outline-black'):
         for s in(24,48,96):os.makedirs(f'{PNG}/{col}/{s}')
     with mp.Pool() as p:res=p.map(one,NAMES,chunksize=16)
-    print(len(res),[ (n,e) for n,t,e in res if e])
+    print(len(res),[ (n,e) for n,t,e,_ in res if e])
     seen={};
-    for n,t,e in res:seen.setdefault(t,[]).append(n)
-    print('dups',[v for v in seen.values() if len(v)>1]);print('bytes',sum(len(t) for _,t,_ in res),max((len(t),n) for n,t,_ in res))
+    for n,t,e,_ in res:seen.setdefault(t,[]).append(n)
+    print('dups',[v for v in seen.values() if len(v)>1]);print('bytes',sum(len(t) for _,t,_,_ in res),max((len(t),n) for n,t,_,_ in res))
     print('missing',{i['name'] for i in m['icons']}-set(NAMES),'extras',sorted(set(NAMES)-{i['name'] for i in m['icons']}))
     for i in m['icons']:i['status']='reviewed'
-    m['extras']=sorted(set(NAMES)-{i['name'] for i in m['icons']}-set(new.N));m['version']='1.3.1'
+    m['extras']=sorted(set(NAMES)-{i['name'] for i in m['icons']}-set(new.N));m['version']='1.4.0'
     m['expansion']=[{'name':n,'category':a.split(':')[0],'tags':t} for n,(a,t,_) in new.N.items()];json.dump(m,open(f'{R}/manifest.json','w'),indent=1)
     f=ImageFont.load_default(size=11);F=ImageFont.load_default(size=26);cat={}
     for i in m['icons']:
@@ -60,9 +63,11 @@ if __name__=='__main__':
             P=page(ns[j*100:j*100+100],f'{c_}  {j+1}/{k}');P=P.convert('L').quantize(24);P.save(f'{R}/lists/{c_}-{j+1}.png',optimize=True);pages.append(P)
     pages=[q.convert('L') for q in pages]
     pages[0].save(f'{R}/lists/all-lists.pdf',save_all=True,append_images=pages[1:],resolution=110)
-    C=48;s=44;W=Image.new('RGB',(C*56+40,-(-len(NAMES)//C)*56+40),'#141414')
-    for i,n in enumerate(NAMES):
-        im=Image.open(f'{PNG}/white/48/{n}.png').convert('RGBA').resize((38,38),3);W.paste(im,(29+i%C*56,29+i//C*56),im)
-    W.save(f'{R}/lists/overview.png',optimize=True);print(W.size,len(pages))
+    for src,out in(('white','overview'),('outline-white','overview-outline')):
+        C=48;W=Image.new('RGB',(C*56+40,-(-len(NAMES)//C)*56+40),'#141414')
+        for i,n in enumerate(NAMES):
+            im=Image.open(f'{PNG}/{src}/48/{n}.png').convert('RGBA').resize((38,38),3);W.paste(im,(29+i%C*56,29+i//C*56),im)
+        W.save(f'{R}/lists/{out}.png',optimize=True)
+    print(W.size,len(pages))
     import table;table.main()
     import browse;browse.main()

@@ -22,7 +22,7 @@ page=B(12,12,8,10.3,4.4)
 H=over.build.SIL['house']
 add('school','homework','study assignment house book task',D(H,m(R_('book-open',w=9.4,x=0,y=0),12,14)))
 add('school','timetable','schedule lessons plan week periods',U(B(12,4.3,10.2,2.5,2.2),B(5,11.6,3.2,3,1.9),B(5,19,3.2,2.6,1.9),B(12,13.2,2.6,4.6,1.9),B(12,20.3,2.6,1.5,1.2),B(19,10.2,3.2,1.6,1.3),B(19,17.6,3.2,4,1.9)))
-LA=U(line([(-2.9,3.6),(0,-3.8),(2.9,3.6)],2),line([(-1.9,1.3),(1.9,1.3)],1.8))
+LA=simple.fresh.AA(-4.6,-5,4.6,5,1.95)
 add('school','grade','mark score result a plus exam',D(page,m(sc(LA,.92),10.3,12.6),m(sc(g_plus(3,2.1),.78),16.4,7.6)))
 add('school','exam','test paper timed clock',place_badge(D(m(page,-1.4,-.6),L(2,(7.4,7),(13.6,7)),L(2,(7.4,11.2),(11.6,11.2)),L(2,(7.4,15.4),(9.4,15.4))),g_clock(5,1.8),17.4,17.2))
 add('school','report-card','grades certificate results star',D(page,m(g_star(8),12,8.4),L(2,(8,15),(16,15)),L(2,(8,18.6),(13,18.6))))
@@ -277,7 +277,8 @@ add('ui','window-band-arrow-out','open external link share',U(wb,m(rot(soft(U(L(
 # same band idea for panels
 for n,a,t in(('left',0,'sidebar'),('right',180,'sidebar'),('bottom',-90,'footer dock')):
     add('ui','window-band-'+n,'panel layout '+t,rot(D(B(12,12,10.4,10.4,6.2),B(13.9,12,6.1,8,4.2)),a,(12,12)))
-def ring(g):return D(U(m(sc(O['bell'],.9,(12,12)),0,.4),both(soft(arc(12,12.6,11.4,207,232,2.2),0))),m(g,12,10.8))
+def ring(g):
+    return D(U(m(sc(O['bell'],.9,(12,12)),0,.4),both(soft(arc(12,12.6,11.4,207,232,2.2),0))),m(g,12,10.8) if not g.is_empty else g)
 for n,t,g in(('check','done',g_check(2.2)),('plus','add',g_plus(3.3,2.1)),('x','mute stop',g_x(3.2,2.1)),('exclamation-point','urgent',sc(g_excl(),.82)),('zap','instant',bolt_(7.6))):add('time','bell-ring-'+n,'notification alarm '+t,ring(g))
 HAND=len(N)
 # ---------------- missing badge variants, built like the rest of the set
@@ -318,6 +319,8 @@ mic:plus check x cog lock sparkles
 globe:search star heart cog shield user zap sync sparkles
 printer:cog off sync exclamation-point clock plus
 clipboard:search heart user star lock cog sparkles exclamation-point question-mark
+notepad:plus check x pen star heart lock clock search sparkles
+notebook:plus check x star heart lock clock search sparkles
 sticky-note:star heart lock clock pen sparkles pin search
 wifi:check x plus exclamation-point question-mark search
 eye:check plus x cog lock search sparkles
@@ -360,7 +363,7 @@ rocket:plus star
 flag:check plus x star
 umbrella:check plus
 tv:check plus x cog heart star'''
-skipped=[]
+skipped=[];RX={}
 small={'heart','star','clock','lock','bookmark','mouse','pill','user'}
 for row in MX.split('\n'):
     b,ss=row.split(':')
@@ -385,7 +388,15 @@ for row in MX.split('\n'):
                 for q in parts(soft(D(p,halo(gl,1.35)),.4,0)):
                     if q.area>.97*p.area or q.area>max(2.2,min(4.5,.35*p.area)):cut.append(q)
             g=U(*cut,gl)
+        if s!='off' and b not in('headphones','battery'):RX[n]=(b,base,gl,None if b in('smartphone','tablet','house','package') else k)
         cat=next((i for i in [b]),b);N[n]=('variants:'+b,(b.replace('-',' ')+' '+TG[s]).split(),center(g))
+# not filled versions that need more air than the filled ones
+def _rings():
+    from outline import outline
+    e=outline(ring(Polygon()))
+    for n,g in(('check',g_check(2)),('plus',g_plus(3,1.9)),('x',g_x(3,1.9)),('exclamation-point',sc(g_excl(),.75)),('zap',bolt_(6.4))):build.OUTLINE['bell-ring-'+n]=U(e,m(sc(g,.88),12,11.2))
+import build
+_rings()
 if __name__=='__main__':
     print(HAND,len(N)-HAND,'skipped',skipped);import sheet,shutil
     print('clash',[n for n in N if n in ALL or n in O])

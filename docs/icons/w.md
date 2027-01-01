@@ -4,74 +4,74 @@
 
 [← V](v.md) · [Alle Buchstaben](../../ICONS.md) · [X →](x.md)
 
-| Nr. | Icon | ID |
-|---:|:---:|:---|
-| 2862 | <img src="../preview/wallet.svg" width="52" height="52" alt="wallet"> | [`wallet`](../../svg/wallet.svg) |
-| 2863 | <img src="../preview/wallet-cards.svg" width="52" height="52" alt="wallet-cards"> | [`wallet-cards`](../../svg/wallet-cards.svg) |
-| 2864 | <img src="../preview/wallet-check.svg" width="52" height="52" alt="wallet-check"> | [`wallet-check`](../../svg/wallet-check.svg) |
-| 2865 | <img src="../preview/wallet-heart.svg" width="52" height="52" alt="wallet-heart"> | [`wallet-heart`](../../svg/wallet-heart.svg) |
-| 2866 | <img src="../preview/wallet-lock.svg" width="52" height="52" alt="wallet-lock"> | [`wallet-lock`](../../svg/wallet-lock.svg) |
-| 2867 | <img src="../preview/wallet-minimal.svg" width="52" height="52" alt="wallet-minimal"> | [`wallet-minimal`](../../svg/wallet-minimal.svg) |
-| 2868 | <img src="../preview/wallet-minus.svg" width="52" height="52" alt="wallet-minus"> | [`wallet-minus`](../../svg/wallet-minus.svg) |
-| 2869 | <img src="../preview/wallet-plus.svg" width="52" height="52" alt="wallet-plus"> | [`wallet-plus`](../../svg/wallet-plus.svg) |
-| 2870 | <img src="../preview/wallet-star.svg" width="52" height="52" alt="wallet-star"> | [`wallet-star`](../../svg/wallet-star.svg) |
-| 2871 | <img src="../preview/wallet-x.svg" width="52" height="52" alt="wallet-x"> | [`wallet-x`](../../svg/wallet-x.svg) |
-| 2872 | <img src="../preview/wallpaper.svg" width="52" height="52" alt="wallpaper"> | [`wallpaper`](../../svg/wallpaper.svg) |
-| 2873 | <img src="../preview/wand.svg" width="52" height="52" alt="wand"> | [`wand`](../../svg/wand.svg) |
-| 2874 | <img src="../preview/wand-sparkles.svg" width="52" height="52" alt="wand-sparkles"> | [`wand-sparkles`](../../svg/wand-sparkles.svg) |
-| 2875 | <img src="../preview/wand-stars.svg" width="52" height="52" alt="wand-stars"> | [`wand-stars`](../../svg/wand-stars.svg) |
-| 2876 | <img src="../preview/wardrobe.svg" width="52" height="52" alt="wardrobe"> | [`wardrobe`](../../svg/wardrobe.svg) |
-| 2877 | <img src="../preview/warehouse.svg" width="52" height="52" alt="warehouse"> | [`warehouse`](../../svg/warehouse.svg) |
-| 2878 | <img src="../preview/warehouse-waves.svg" width="52" height="52" alt="warehouse-waves"> | [`warehouse-waves`](../../svg/warehouse-waves.svg) |
-| 2879 | <img src="../preview/washing-machine.svg" width="52" height="52" alt="washing-machine"> | [`washing-machine`](../../svg/washing-machine.svg) |
-| 2880 | <img src="../preview/watch.svg" width="52" height="52" alt="watch"> | [`watch`](../../svg/watch.svg) |
-| 2881 | <img src="../preview/watermelon.svg" width="52" height="52" alt="watermelon"> | [`watermelon`](../../svg/watermelon.svg) |
-| 2882 | <img src="../preview/waves-arrow-down.svg" width="52" height="52" alt="waves-arrow-down"> | [`waves-arrow-down`](../../svg/waves-arrow-down.svg) |
-| 2883 | <img src="../preview/waves-arrow-up.svg" width="52" height="52" alt="waves-arrow-up"> | [`waves-arrow-up`](../../svg/waves-arrow-up.svg) |
-| 2884 | <img src="../preview/waves-horizontal.svg" width="52" height="52" alt="waves-horizontal"> | [`waves-horizontal`](../../svg/waves-horizontal.svg) |
-| 2885 | <img src="../preview/waves-ladder.svg" width="52" height="52" alt="waves-ladder"> | [`waves-ladder`](../../svg/waves-ladder.svg) |
-| 2886 | <img src="../preview/waves-vertical.svg" width="52" height="52" alt="waves-vertical"> | [`waves-vertical`](../../svg/waves-vertical.svg) |
-| 2887 | <img src="../preview/waypoints.svg" width="52" height="52" alt="waypoints"> | [`waypoints`](../../svg/waypoints.svg) |
-| 2888 | <img src="../preview/webcam.svg" width="52" height="52" alt="webcam"> | [`webcam`](../../svg/webcam.svg) |
-| 2889 | <img src="../preview/webcam-off.svg" width="52" height="52" alt="webcam-off"> | [`webcam-off`](../../svg/webcam-off.svg) |
-| 2890 | <img src="../preview/webhook.svg" width="52" height="52" alt="webhook"> | [`webhook`](../../svg/webhook.svg) |
-| 2891 | <img src="../preview/webhook-off.svg" width="52" height="52" alt="webhook-off"> | [`webhook-off`](../../svg/webhook-off.svg) |
-| 2892 | <img src="../preview/weight.svg" width="52" height="52" alt="weight"> | [`weight`](../../svg/weight.svg) |
-| 2893 | <img src="../preview/weight-tilde.svg" width="52" height="52" alt="weight-tilde"> | [`weight-tilde`](../../svg/weight-tilde.svg) |
-| 2894 | <img src="../preview/whale.svg" width="52" height="52" alt="whale"> | [`whale`](../../svg/whale.svg) |
-| 2895 | <img src="../preview/wheat.svg" width="52" height="52" alt="wheat"> | [`wheat`](../../svg/wheat.svg) |
-| 2896 | <img src="../preview/wheat-off.svg" width="52" height="52" alt="wheat-off"> | [`wheat-off`](../../svg/wheat-off.svg) |
-| 2897 | <img src="../preview/whistle.svg" width="52" height="52" alt="whistle"> | [`whistle`](../../svg/whistle.svg) |
-| 2898 | <img src="../preview/whiteboard.svg" width="52" height="52" alt="whiteboard"> | [`whiteboard`](../../svg/whiteboard.svg) |
-| 2899 | <img src="../preview/whole-word.svg" width="52" height="52" alt="whole-word"> | [`whole-word`](../../svg/whole-word.svg) |
-| 2900 | <img src="../preview/wifi.svg" width="52" height="52" alt="wifi"> | [`wifi`](../../svg/wifi.svg) |
-| 2901 | <img src="../preview/wifi-check.svg" width="52" height="52" alt="wifi-check"> | [`wifi-check`](../../svg/wifi-check.svg) |
-| 2902 | <img src="../preview/wifi-cog.svg" width="52" height="52" alt="wifi-cog"> | [`wifi-cog`](../../svg/wifi-cog.svg) |
-| 2903 | <img src="../preview/wifi-exclamation-point.svg" width="52" height="52" alt="wifi-exclamation-point"> | [`wifi-exclamation-point`](../../svg/wifi-exclamation-point.svg) |
-| 2904 | <img src="../preview/wifi-high.svg" width="52" height="52" alt="wifi-high"> | [`wifi-high`](../../svg/wifi-high.svg) |
-| 2905 | <img src="../preview/wifi-lock.svg" width="52" height="52" alt="wifi-lock"> | [`wifi-lock`](../../svg/wifi-lock.svg) |
-| 2906 | <img src="../preview/wifi-low.svg" width="52" height="52" alt="wifi-low"> | [`wifi-low`](../../svg/wifi-low.svg) |
-| 2907 | <img src="../preview/wifi-off.svg" width="52" height="52" alt="wifi-off"> | [`wifi-off`](../../svg/wifi-off.svg) |
-| 2908 | <img src="../preview/wifi-pen.svg" width="52" height="52" alt="wifi-pen"> | [`wifi-pen`](../../svg/wifi-pen.svg) |
-| 2909 | <img src="../preview/wifi-plus.svg" width="52" height="52" alt="wifi-plus"> | [`wifi-plus`](../../svg/wifi-plus.svg) |
-| 2910 | <img src="../preview/wifi-question-mark.svg" width="52" height="52" alt="wifi-question-mark"> | [`wifi-question-mark`](../../svg/wifi-question-mark.svg) |
-| 2911 | <img src="../preview/wifi-search.svg" width="52" height="52" alt="wifi-search"> | [`wifi-search`](../../svg/wifi-search.svg) |
-| 2912 | <img src="../preview/wifi-sync.svg" width="52" height="52" alt="wifi-sync"> | [`wifi-sync`](../../svg/wifi-sync.svg) |
-| 2913 | <img src="../preview/wifi-x.svg" width="52" height="52" alt="wifi-x"> | [`wifi-x`](../../svg/wifi-x.svg) |
-| 2914 | <img src="../preview/wifi-zero.svg" width="52" height="52" alt="wifi-zero"> | [`wifi-zero`](../../svg/wifi-zero.svg) |
-| 2915 | <img src="../preview/wind.svg" width="52" height="52" alt="wind"> | [`wind`](../../svg/wind.svg) |
-| 2916 | <img src="../preview/wind-arrow-down.svg" width="52" height="52" alt="wind-arrow-down"> | [`wind-arrow-down`](../../svg/wind-arrow-down.svg) |
-| 2917 | <img src="../preview/wind-arrow-up.svg" width="52" height="52" alt="wind-arrow-up"> | [`wind-arrow-up`](../../svg/wind-arrow-up.svg) |
-| 2918 | <img src="../preview/windmill.svg" width="52" height="52" alt="windmill"> | [`windmill`](../../svg/windmill.svg) |
-| 2919 | <img src="../preview/window-band-arrow-out.svg" width="52" height="52" alt="window-band-arrow-out"> | [`window-band-arrow-out`](../../svg/window-band-arrow-out.svg) |
-| 2920 | <img src="../preview/window-band-bottom.svg" width="52" height="52" alt="window-band-bottom"> | [`window-band-bottom`](../../svg/window-band-bottom.svg) |
-| 2921 | <img src="../preview/window-band-left.svg" width="52" height="52" alt="window-band-left"> | [`window-band-left`](../../svg/window-band-left.svg) |
-| 2922 | <img src="../preview/window-band-right.svg" width="52" height="52" alt="window-band-right"> | [`window-band-right`](../../svg/window-band-right.svg) |
-| 2923 | <img src="../preview/wine.svg" width="52" height="52" alt="wine"> | [`wine`](../../svg/wine.svg) |
-| 2924 | <img src="../preview/wine-off.svg" width="52" height="52" alt="wine-off"> | [`wine-off`](../../svg/wine-off.svg) |
-| 2925 | <img src="../preview/workflow.svg" width="52" height="52" alt="workflow"> | [`workflow`](../../svg/workflow.svg) |
-| 2926 | <img src="../preview/worm.svg" width="52" height="52" alt="worm"> | [`worm`](../../svg/worm.svg) |
-| 2927 | <img src="../preview/wrench.svg" width="52" height="52" alt="wrench"> | [`wrench`](../../svg/wrench.svg) |
-| 2928 | <img src="../preview/wrench-off.svg" width="52" height="52" alt="wrench-off"> | [`wrench-off`](../../svg/wrench-off.svg) |
+| Nr. | Gefüllt | Nicht gefüllt | ID |
+|---:|:---:|:---:|:---|
+| 2882 | <img src="../preview/wallet.svg" width="52" height="52" alt="wallet"> | <img src="../preview-outline/wallet.svg" width="52" height="52" alt="wallet, nicht gefüllt"> | `wallet`<br>[SVG](../../svg/wallet.svg) · [Outline](../../outline/wallet.svg) |
+| 2883 | <img src="../preview/wallet-cards.svg" width="52" height="52" alt="wallet-cards"> | <img src="../preview-outline/wallet-cards.svg" width="52" height="52" alt="wallet-cards, nicht gefüllt"> | `wallet-cards`<br>[SVG](../../svg/wallet-cards.svg) · [Outline](../../outline/wallet-cards.svg) |
+| 2884 | <img src="../preview/wallet-check.svg" width="52" height="52" alt="wallet-check"> | <img src="../preview-outline/wallet-check.svg" width="52" height="52" alt="wallet-check, nicht gefüllt"> | `wallet-check`<br>[SVG](../../svg/wallet-check.svg) · [Outline](../../outline/wallet-check.svg) |
+| 2885 | <img src="../preview/wallet-heart.svg" width="52" height="52" alt="wallet-heart"> | <img src="../preview-outline/wallet-heart.svg" width="52" height="52" alt="wallet-heart, nicht gefüllt"> | `wallet-heart`<br>[SVG](../../svg/wallet-heart.svg) · [Outline](../../outline/wallet-heart.svg) |
+| 2886 | <img src="../preview/wallet-lock.svg" width="52" height="52" alt="wallet-lock"> | <img src="../preview-outline/wallet-lock.svg" width="52" height="52" alt="wallet-lock, nicht gefüllt"> | `wallet-lock`<br>[SVG](../../svg/wallet-lock.svg) · [Outline](../../outline/wallet-lock.svg) |
+| 2887 | <img src="../preview/wallet-minimal.svg" width="52" height="52" alt="wallet-minimal"> | <img src="../preview-outline/wallet-minimal.svg" width="52" height="52" alt="wallet-minimal, nicht gefüllt"> | `wallet-minimal`<br>[SVG](../../svg/wallet-minimal.svg) · [Outline](../../outline/wallet-minimal.svg) |
+| 2888 | <img src="../preview/wallet-minus.svg" width="52" height="52" alt="wallet-minus"> | <img src="../preview-outline/wallet-minus.svg" width="52" height="52" alt="wallet-minus, nicht gefüllt"> | `wallet-minus`<br>[SVG](../../svg/wallet-minus.svg) · [Outline](../../outline/wallet-minus.svg) |
+| 2889 | <img src="../preview/wallet-plus.svg" width="52" height="52" alt="wallet-plus"> | <img src="../preview-outline/wallet-plus.svg" width="52" height="52" alt="wallet-plus, nicht gefüllt"> | `wallet-plus`<br>[SVG](../../svg/wallet-plus.svg) · [Outline](../../outline/wallet-plus.svg) |
+| 2890 | <img src="../preview/wallet-star.svg" width="52" height="52" alt="wallet-star"> | <img src="../preview-outline/wallet-star.svg" width="52" height="52" alt="wallet-star, nicht gefüllt"> | `wallet-star`<br>[SVG](../../svg/wallet-star.svg) · [Outline](../../outline/wallet-star.svg) |
+| 2891 | <img src="../preview/wallet-x.svg" width="52" height="52" alt="wallet-x"> | <img src="../preview-outline/wallet-x.svg" width="52" height="52" alt="wallet-x, nicht gefüllt"> | `wallet-x`<br>[SVG](../../svg/wallet-x.svg) · [Outline](../../outline/wallet-x.svg) |
+| 2892 | <img src="../preview/wallpaper.svg" width="52" height="52" alt="wallpaper"> | <img src="../preview-outline/wallpaper.svg" width="52" height="52" alt="wallpaper, nicht gefüllt"> | `wallpaper`<br>[SVG](../../svg/wallpaper.svg) · [Outline](../../outline/wallpaper.svg) |
+| 2893 | <img src="../preview/wand.svg" width="52" height="52" alt="wand"> | <img src="../preview-outline/wand.svg" width="52" height="52" alt="wand, nicht gefüllt"> | `wand`<br>[SVG](../../svg/wand.svg) · [Outline](../../outline/wand.svg) |
+| 2894 | <img src="../preview/wand-sparkles.svg" width="52" height="52" alt="wand-sparkles"> | <img src="../preview-outline/wand-sparkles.svg" width="52" height="52" alt="wand-sparkles, nicht gefüllt"> | `wand-sparkles`<br>[SVG](../../svg/wand-sparkles.svg) · [Outline](../../outline/wand-sparkles.svg) |
+| 2895 | <img src="../preview/wand-stars.svg" width="52" height="52" alt="wand-stars"> | <img src="../preview-outline/wand-stars.svg" width="52" height="52" alt="wand-stars, nicht gefüllt"> | `wand-stars`<br>[SVG](../../svg/wand-stars.svg) · [Outline](../../outline/wand-stars.svg) |
+| 2896 | <img src="../preview/wardrobe.svg" width="52" height="52" alt="wardrobe"> | <img src="../preview-outline/wardrobe.svg" width="52" height="52" alt="wardrobe, nicht gefüllt"> | `wardrobe`<br>[SVG](../../svg/wardrobe.svg) · [Outline](../../outline/wardrobe.svg) |
+| 2897 | <img src="../preview/warehouse.svg" width="52" height="52" alt="warehouse"> | <img src="../preview-outline/warehouse.svg" width="52" height="52" alt="warehouse, nicht gefüllt"> | `warehouse`<br>[SVG](../../svg/warehouse.svg) · [Outline](../../outline/warehouse.svg) |
+| 2898 | <img src="../preview/warehouse-waves.svg" width="52" height="52" alt="warehouse-waves"> | <img src="../preview-outline/warehouse-waves.svg" width="52" height="52" alt="warehouse-waves, nicht gefüllt"> | `warehouse-waves`<br>[SVG](../../svg/warehouse-waves.svg) · [Outline](../../outline/warehouse-waves.svg) |
+| 2899 | <img src="../preview/washing-machine.svg" width="52" height="52" alt="washing-machine"> | <img src="../preview-outline/washing-machine.svg" width="52" height="52" alt="washing-machine, nicht gefüllt"> | `washing-machine`<br>[SVG](../../svg/washing-machine.svg) · [Outline](../../outline/washing-machine.svg) |
+| 2900 | <img src="../preview/watch.svg" width="52" height="52" alt="watch"> | <img src="../preview-outline/watch.svg" width="52" height="52" alt="watch, nicht gefüllt"> | `watch`<br>[SVG](../../svg/watch.svg) · [Outline](../../outline/watch.svg) |
+| 2901 | <img src="../preview/watermelon.svg" width="52" height="52" alt="watermelon"> | <img src="../preview-outline/watermelon.svg" width="52" height="52" alt="watermelon, nicht gefüllt"> | `watermelon`<br>[SVG](../../svg/watermelon.svg) · [Outline](../../outline/watermelon.svg) |
+| 2902 | <img src="../preview/waves-arrow-down.svg" width="52" height="52" alt="waves-arrow-down"> | <img src="../preview-outline/waves-arrow-down.svg" width="52" height="52" alt="waves-arrow-down, nicht gefüllt"> | `waves-arrow-down`<br>[SVG](../../svg/waves-arrow-down.svg) · [Outline](../../outline/waves-arrow-down.svg) |
+| 2903 | <img src="../preview/waves-arrow-up.svg" width="52" height="52" alt="waves-arrow-up"> | <img src="../preview-outline/waves-arrow-up.svg" width="52" height="52" alt="waves-arrow-up, nicht gefüllt"> | `waves-arrow-up`<br>[SVG](../../svg/waves-arrow-up.svg) · [Outline](../../outline/waves-arrow-up.svg) |
+| 2904 | <img src="../preview/waves-horizontal.svg" width="52" height="52" alt="waves-horizontal"> | <img src="../preview-outline/waves-horizontal.svg" width="52" height="52" alt="waves-horizontal, nicht gefüllt"> | `waves-horizontal`<br>[SVG](../../svg/waves-horizontal.svg) · [Outline](../../outline/waves-horizontal.svg) |
+| 2905 | <img src="../preview/waves-ladder.svg" width="52" height="52" alt="waves-ladder"> | <img src="../preview-outline/waves-ladder.svg" width="52" height="52" alt="waves-ladder, nicht gefüllt"> | `waves-ladder`<br>[SVG](../../svg/waves-ladder.svg) · [Outline](../../outline/waves-ladder.svg) |
+| 2906 | <img src="../preview/waves-vertical.svg" width="52" height="52" alt="waves-vertical"> | <img src="../preview-outline/waves-vertical.svg" width="52" height="52" alt="waves-vertical, nicht gefüllt"> | `waves-vertical`<br>[SVG](../../svg/waves-vertical.svg) · [Outline](../../outline/waves-vertical.svg) |
+| 2907 | <img src="../preview/waypoints.svg" width="52" height="52" alt="waypoints"> | <img src="../preview-outline/waypoints.svg" width="52" height="52" alt="waypoints, nicht gefüllt"> | `waypoints`<br>[SVG](../../svg/waypoints.svg) · [Outline](../../outline/waypoints.svg) |
+| 2908 | <img src="../preview/webcam.svg" width="52" height="52" alt="webcam"> | <img src="../preview-outline/webcam.svg" width="52" height="52" alt="webcam, nicht gefüllt"> | `webcam`<br>[SVG](../../svg/webcam.svg) · [Outline](../../outline/webcam.svg) |
+| 2909 | <img src="../preview/webcam-off.svg" width="52" height="52" alt="webcam-off"> | <img src="../preview-outline/webcam-off.svg" width="52" height="52" alt="webcam-off, nicht gefüllt"> | `webcam-off`<br>[SVG](../../svg/webcam-off.svg) · [Outline](../../outline/webcam-off.svg) |
+| 2910 | <img src="../preview/webhook.svg" width="52" height="52" alt="webhook"> | <img src="../preview-outline/webhook.svg" width="52" height="52" alt="webhook, nicht gefüllt"> | `webhook`<br>[SVG](../../svg/webhook.svg) · [Outline](../../outline/webhook.svg) |
+| 2911 | <img src="../preview/webhook-off.svg" width="52" height="52" alt="webhook-off"> | <img src="../preview-outline/webhook-off.svg" width="52" height="52" alt="webhook-off, nicht gefüllt"> | `webhook-off`<br>[SVG](../../svg/webhook-off.svg) · [Outline](../../outline/webhook-off.svg) |
+| 2912 | <img src="../preview/weight.svg" width="52" height="52" alt="weight"> | <img src="../preview-outline/weight.svg" width="52" height="52" alt="weight, nicht gefüllt"> | `weight`<br>[SVG](../../svg/weight.svg) · [Outline](../../outline/weight.svg) |
+| 2913 | <img src="../preview/weight-tilde.svg" width="52" height="52" alt="weight-tilde"> | <img src="../preview-outline/weight-tilde.svg" width="52" height="52" alt="weight-tilde, nicht gefüllt"> | `weight-tilde`<br>[SVG](../../svg/weight-tilde.svg) · [Outline](../../outline/weight-tilde.svg) |
+| 2914 | <img src="../preview/whale.svg" width="52" height="52" alt="whale"> | <img src="../preview-outline/whale.svg" width="52" height="52" alt="whale, nicht gefüllt"> | `whale`<br>[SVG](../../svg/whale.svg) · [Outline](../../outline/whale.svg) |
+| 2915 | <img src="../preview/wheat.svg" width="52" height="52" alt="wheat"> | <img src="../preview-outline/wheat.svg" width="52" height="52" alt="wheat, nicht gefüllt"> | `wheat`<br>[SVG](../../svg/wheat.svg) · [Outline](../../outline/wheat.svg) |
+| 2916 | <img src="../preview/wheat-off.svg" width="52" height="52" alt="wheat-off"> | <img src="../preview-outline/wheat-off.svg" width="52" height="52" alt="wheat-off, nicht gefüllt"> | `wheat-off`<br>[SVG](../../svg/wheat-off.svg) · [Outline](../../outline/wheat-off.svg) |
+| 2917 | <img src="../preview/whistle.svg" width="52" height="52" alt="whistle"> | <img src="../preview-outline/whistle.svg" width="52" height="52" alt="whistle, nicht gefüllt"> | `whistle`<br>[SVG](../../svg/whistle.svg) · [Outline](../../outline/whistle.svg) |
+| 2918 | <img src="../preview/whiteboard.svg" width="52" height="52" alt="whiteboard"> | <img src="../preview-outline/whiteboard.svg" width="52" height="52" alt="whiteboard, nicht gefüllt"> | `whiteboard`<br>[SVG](../../svg/whiteboard.svg) · [Outline](../../outline/whiteboard.svg) |
+| 2919 | <img src="../preview/whole-word.svg" width="52" height="52" alt="whole-word"> | <img src="../preview-outline/whole-word.svg" width="52" height="52" alt="whole-word, nicht gefüllt"> | `whole-word`<br>[SVG](../../svg/whole-word.svg) · [Outline](../../outline/whole-word.svg) |
+| 2920 | <img src="../preview/wifi.svg" width="52" height="52" alt="wifi"> | <img src="../preview-outline/wifi.svg" width="52" height="52" alt="wifi, nicht gefüllt"> | `wifi`<br>[SVG](../../svg/wifi.svg) · [Outline](../../outline/wifi.svg) |
+| 2921 | <img src="../preview/wifi-check.svg" width="52" height="52" alt="wifi-check"> | <img src="../preview-outline/wifi-check.svg" width="52" height="52" alt="wifi-check, nicht gefüllt"> | `wifi-check`<br>[SVG](../../svg/wifi-check.svg) · [Outline](../../outline/wifi-check.svg) |
+| 2922 | <img src="../preview/wifi-cog.svg" width="52" height="52" alt="wifi-cog"> | <img src="../preview-outline/wifi-cog.svg" width="52" height="52" alt="wifi-cog, nicht gefüllt"> | `wifi-cog`<br>[SVG](../../svg/wifi-cog.svg) · [Outline](../../outline/wifi-cog.svg) |
+| 2923 | <img src="../preview/wifi-exclamation-point.svg" width="52" height="52" alt="wifi-exclamation-point"> | <img src="../preview-outline/wifi-exclamation-point.svg" width="52" height="52" alt="wifi-exclamation-point, nicht gefüllt"> | `wifi-exclamation-point`<br>[SVG](../../svg/wifi-exclamation-point.svg) · [Outline](../../outline/wifi-exclamation-point.svg) |
+| 2924 | <img src="../preview/wifi-high.svg" width="52" height="52" alt="wifi-high"> | <img src="../preview-outline/wifi-high.svg" width="52" height="52" alt="wifi-high, nicht gefüllt"> | `wifi-high`<br>[SVG](../../svg/wifi-high.svg) · [Outline](../../outline/wifi-high.svg) |
+| 2925 | <img src="../preview/wifi-lock.svg" width="52" height="52" alt="wifi-lock"> | <img src="../preview-outline/wifi-lock.svg" width="52" height="52" alt="wifi-lock, nicht gefüllt"> | `wifi-lock`<br>[SVG](../../svg/wifi-lock.svg) · [Outline](../../outline/wifi-lock.svg) |
+| 2926 | <img src="../preview/wifi-low.svg" width="52" height="52" alt="wifi-low"> | <img src="../preview-outline/wifi-low.svg" width="52" height="52" alt="wifi-low, nicht gefüllt"> | `wifi-low`<br>[SVG](../../svg/wifi-low.svg) · [Outline](../../outline/wifi-low.svg) |
+| 2927 | <img src="../preview/wifi-off.svg" width="52" height="52" alt="wifi-off"> | <img src="../preview-outline/wifi-off.svg" width="52" height="52" alt="wifi-off, nicht gefüllt"> | `wifi-off`<br>[SVG](../../svg/wifi-off.svg) · [Outline](../../outline/wifi-off.svg) |
+| 2928 | <img src="../preview/wifi-pen.svg" width="52" height="52" alt="wifi-pen"> | <img src="../preview-outline/wifi-pen.svg" width="52" height="52" alt="wifi-pen, nicht gefüllt"> | `wifi-pen`<br>[SVG](../../svg/wifi-pen.svg) · [Outline](../../outline/wifi-pen.svg) |
+| 2929 | <img src="../preview/wifi-plus.svg" width="52" height="52" alt="wifi-plus"> | <img src="../preview-outline/wifi-plus.svg" width="52" height="52" alt="wifi-plus, nicht gefüllt"> | `wifi-plus`<br>[SVG](../../svg/wifi-plus.svg) · [Outline](../../outline/wifi-plus.svg) |
+| 2930 | <img src="../preview/wifi-question-mark.svg" width="52" height="52" alt="wifi-question-mark"> | <img src="../preview-outline/wifi-question-mark.svg" width="52" height="52" alt="wifi-question-mark, nicht gefüllt"> | `wifi-question-mark`<br>[SVG](../../svg/wifi-question-mark.svg) · [Outline](../../outline/wifi-question-mark.svg) |
+| 2931 | <img src="../preview/wifi-search.svg" width="52" height="52" alt="wifi-search"> | <img src="../preview-outline/wifi-search.svg" width="52" height="52" alt="wifi-search, nicht gefüllt"> | `wifi-search`<br>[SVG](../../svg/wifi-search.svg) · [Outline](../../outline/wifi-search.svg) |
+| 2932 | <img src="../preview/wifi-sync.svg" width="52" height="52" alt="wifi-sync"> | <img src="../preview-outline/wifi-sync.svg" width="52" height="52" alt="wifi-sync, nicht gefüllt"> | `wifi-sync`<br>[SVG](../../svg/wifi-sync.svg) · [Outline](../../outline/wifi-sync.svg) |
+| 2933 | <img src="../preview/wifi-x.svg" width="52" height="52" alt="wifi-x"> | <img src="../preview-outline/wifi-x.svg" width="52" height="52" alt="wifi-x, nicht gefüllt"> | `wifi-x`<br>[SVG](../../svg/wifi-x.svg) · [Outline](../../outline/wifi-x.svg) |
+| 2934 | <img src="../preview/wifi-zero.svg" width="52" height="52" alt="wifi-zero"> | <img src="../preview-outline/wifi-zero.svg" width="52" height="52" alt="wifi-zero, nicht gefüllt"> | `wifi-zero`<br>[SVG](../../svg/wifi-zero.svg) · [Outline](../../outline/wifi-zero.svg) |
+| 2935 | <img src="../preview/wind.svg" width="52" height="52" alt="wind"> | <img src="../preview-outline/wind.svg" width="52" height="52" alt="wind, nicht gefüllt"> | `wind`<br>[SVG](../../svg/wind.svg) · [Outline](../../outline/wind.svg) |
+| 2936 | <img src="../preview/wind-arrow-down.svg" width="52" height="52" alt="wind-arrow-down"> | <img src="../preview-outline/wind-arrow-down.svg" width="52" height="52" alt="wind-arrow-down, nicht gefüllt"> | `wind-arrow-down`<br>[SVG](../../svg/wind-arrow-down.svg) · [Outline](../../outline/wind-arrow-down.svg) |
+| 2937 | <img src="../preview/wind-arrow-up.svg" width="52" height="52" alt="wind-arrow-up"> | <img src="../preview-outline/wind-arrow-up.svg" width="52" height="52" alt="wind-arrow-up, nicht gefüllt"> | `wind-arrow-up`<br>[SVG](../../svg/wind-arrow-up.svg) · [Outline](../../outline/wind-arrow-up.svg) |
+| 2938 | <img src="../preview/windmill.svg" width="52" height="52" alt="windmill"> | <img src="../preview-outline/windmill.svg" width="52" height="52" alt="windmill, nicht gefüllt"> | `windmill`<br>[SVG](../../svg/windmill.svg) · [Outline](../../outline/windmill.svg) |
+| 2939 | <img src="../preview/window-band-arrow-out.svg" width="52" height="52" alt="window-band-arrow-out"> | <img src="../preview-outline/window-band-arrow-out.svg" width="52" height="52" alt="window-band-arrow-out, nicht gefüllt"> | `window-band-arrow-out`<br>[SVG](../../svg/window-band-arrow-out.svg) · [Outline](../../outline/window-band-arrow-out.svg) |
+| 2940 | <img src="../preview/window-band-bottom.svg" width="52" height="52" alt="window-band-bottom"> | <img src="../preview-outline/window-band-bottom.svg" width="52" height="52" alt="window-band-bottom, nicht gefüllt"> | `window-band-bottom`<br>[SVG](../../svg/window-band-bottom.svg) · [Outline](../../outline/window-band-bottom.svg) |
+| 2941 | <img src="../preview/window-band-left.svg" width="52" height="52" alt="window-band-left"> | <img src="../preview-outline/window-band-left.svg" width="52" height="52" alt="window-band-left, nicht gefüllt"> | `window-band-left`<br>[SVG](../../svg/window-band-left.svg) · [Outline](../../outline/window-band-left.svg) |
+| 2942 | <img src="../preview/window-band-right.svg" width="52" height="52" alt="window-band-right"> | <img src="../preview-outline/window-band-right.svg" width="52" height="52" alt="window-band-right, nicht gefüllt"> | `window-band-right`<br>[SVG](../../svg/window-band-right.svg) · [Outline](../../outline/window-band-right.svg) |
+| 2943 | <img src="../preview/wine.svg" width="52" height="52" alt="wine"> | <img src="../preview-outline/wine.svg" width="52" height="52" alt="wine, nicht gefüllt"> | `wine`<br>[SVG](../../svg/wine.svg) · [Outline](../../outline/wine.svg) |
+| 2944 | <img src="../preview/wine-off.svg" width="52" height="52" alt="wine-off"> | <img src="../preview-outline/wine-off.svg" width="52" height="52" alt="wine-off, nicht gefüllt"> | `wine-off`<br>[SVG](../../svg/wine-off.svg) · [Outline](../../outline/wine-off.svg) |
+| 2945 | <img src="../preview/workflow.svg" width="52" height="52" alt="workflow"> | <img src="../preview-outline/workflow.svg" width="52" height="52" alt="workflow, nicht gefüllt"> | `workflow`<br>[SVG](../../svg/workflow.svg) · [Outline](../../outline/workflow.svg) |
+| 2946 | <img src="../preview/worm.svg" width="52" height="52" alt="worm"> | <img src="../preview-outline/worm.svg" width="52" height="52" alt="worm, nicht gefüllt"> | `worm`<br>[SVG](../../svg/worm.svg) · [Outline](../../outline/worm.svg) |
+| 2947 | <img src="../preview/wrench.svg" width="52" height="52" alt="wrench"> | <img src="../preview-outline/wrench.svg" width="52" height="52" alt="wrench, nicht gefüllt"> | `wrench`<br>[SVG](../../svg/wrench.svg) · [Outline](../../outline/wrench.svg) |
+| 2948 | <img src="../preview/wrench-off.svg" width="52" height="52" alt="wrench-off"> | <img src="../preview-outline/wrench-off.svg" width="52" height="52" alt="wrench-off, nicht gefüllt"> | `wrench-off`<br>[SVG](../../svg/wrench-off.svg) · [Outline](../../outline/wrench-off.svg) |
 
 [← V](v.md) · [Alle Buchstaben](../../ICONS.md) · [X →](x.md)

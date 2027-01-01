@@ -1,6 +1,6 @@
 """1.2: calm hand, pointer, palm tree and stylus shapes; everything that uses them follows"""
 from build import *
-import over,align
+import over,align,fresh
 L=lambda w,*p:line(list(p),w)
 m=mv
 # ---- hands: capsule fingers on one soft palm

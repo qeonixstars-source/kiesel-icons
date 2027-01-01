@@ -50,9 +50,15 @@ def halo(g,gap=1.4):
     """negative outline: the badge silhouette grown by an even gap (holes ignored, tiny notches closed)"""
     f=U(*[Polygon(p.exterior) for p in getattr(g,'geoms',[g])])
     return f.buffer(gap+.9,quad_segs=Q).buffer(-.9,quad_segs=Q)
+KEY=lambda g:round(g.area/g.length**2,7)   # same for moved or scaled copies
+REC={}   # area of a badge icon -> (base, badge), so that outline.py can rebuild it as a line icon
+LINE={'on':False}
 def bite(base,g,gap=1.4,r=.4,keep=2.2):
     b=soft(base.difference(halo(g,gap)),r,0)
-    return U(*[p for p in getattr(b,'geoms',[b]) if p.area>keep])
+    if LINE['on']:keep=.9
+    b=U(*[p for p in getattr(b,'geoms',[b]) if p.area>keep])
+    REC[KEY(U(b,g))]=(base,g)
+    return b
 # ---------- masters
 O.update(MM)
 # ---------- folders
@@ -108,7 +114,7 @@ def place(g): return mv(A.scale(g,K,K,origin=(0,0)),ox,oy)
 def dome(): return path((46,214),(46,170,82,144,125,144),(168,144,204,170,204,214),(204,224,198,229,188,229),(62,229),(52,229,46,224,46,214))
 def ub(g,round_=False,r=5.35,cx=16.98,cy=16.78):
     b=dome() if round_ else torso().difference(c(125,85,58)); b=place(b)
-    return cen(U(place(c(125,85,41 if round_ else 39)),big(bite(b,mv(g,cx,cy),1.4,.3)),mv(g,cx,cy)))
+    h=place(c(125,85,41 if round_ else 39));o=U(h,big(bite(b,mv(g,cx,cy),1.4,.3)),mv(g,cx,cy));REC[KEY(o)]=(U(h,b),mv(g,cx,cy));return cen(o)
 B={'check':g_check(),'clock':g_clock(4),'cog':g_gear(4.1,8,1.4),'exclamation-point':mv(g_excl(),-.6,-.7),'key':mv(g_key(.98),.4,0),'lock':g_lock(.98),'minus':g_minus(3.6,2.4),'pen':mv(g_pen(7.6),.3,-.1),'question-mark':mv(g_quest(),.1,-.6),'search':mv(g_search(.98),.1,.1),'shield':g_shield(.95),'star':g_star(8),'x':g_x()}
 for n,g in B.items():
     O['user-'+n]=ub(g);O['user-round-'+n]=ub(g,True)

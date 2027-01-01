@@ -7,6 +7,7 @@ import shapely
 from ext import *
 LU=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','vendor','lucide','icons','')
 W=2.4;CW=2.05;GAP=1.4
+MODE=LINE   # True: solidify() returns the not filled variant
 def flat(p):
     out=[]
     for sp in parse_path(p).continuous_subpaths():
@@ -115,6 +116,16 @@ def solidify(ls,body=None,cw=CW,close=(),fill=True,grow=1.05,rs=None,small=5.3,w
             I+= [q for q in merged(parts(a)) if q.length>.5 or r.length<1]
         b=r.difference(F.buffer(.2)) if not F.is_empty else r
         X+=[q for q in parts(b) if q.geom_type=='LineString' and (q.length>.5 or r.length<.6)]
+    if MODE['on']:
+        lw=1.95;o=[D(B,B.buffer(-lw,quad_segs=Q))] if not B.is_empty else []
+        for l in I:
+            if closed(l) and max(l.bounds[2]-l.bounds[0],l.bounds[3]-l.bounds[1])<=4.1:o.append(Polygon(l.coords).buffer(.5,quad_segs=Q));continue
+            k=c(*l.centroid.coords[0],1.2) if l.length<.3 else l.buffer(lw/2,quad_segs=Q);o.append(k if B.is_empty or l.length<.3 else k.intersection(B))
+        if X:o.append(stroke(X,2.05))
+        g=soft(U(*o),.1,.2)
+        for l in WH:
+            d_=Polygon(l.coords).buffer(.9,quad_segs=Q);g=U(soft(D(g,d_.buffer(1.2,quad_segs=Q)),.3,0),D(d_,d_.buffer(-lw,quad_segs=Q)))
+        return g
     cut=[]
     ring=F.boundary if not F.is_empty else None
     # interior loops

@@ -4,27 +4,27 @@
 
 [← Y](y.md) · [Alle Buchstaben](../../ICONS.md)
 
-| Nr. | Icon | ID |
-|---:|:---:|:---|
-| 2932 | <img src="../preview/zap.svg" width="52" height="52" alt="zap"> | [`zap`](../../svg/zap.svg) |
-| 2933 | <img src="../preview/zap-cards.svg" width="52" height="52" alt="zap-cards"> | [`zap-cards`](../../svg/zap-cards.svg) |
-| 2934 | <img src="../preview/zap-contour.svg" width="52" height="52" alt="zap-contour"> | [`zap-contour`](../../svg/zap-contour.svg) |
-| 2935 | <img src="../preview/zap-off.svg" width="52" height="52" alt="zap-off"> | [`zap-off`](../../svg/zap-off.svg) |
-| 2936 | <img src="../preview/zap-squircle.svg" width="52" height="52" alt="zap-squircle"> | [`zap-squircle`](../../svg/zap-squircle.svg) |
-| 2937 | <img src="../preview/zodiac-aquarius.svg" width="52" height="52" alt="zodiac-aquarius"> | [`zodiac-aquarius`](../../svg/zodiac-aquarius.svg) |
-| 2938 | <img src="../preview/zodiac-aries.svg" width="52" height="52" alt="zodiac-aries"> | [`zodiac-aries`](../../svg/zodiac-aries.svg) |
-| 2939 | <img src="../preview/zodiac-cancer.svg" width="52" height="52" alt="zodiac-cancer"> | [`zodiac-cancer`](../../svg/zodiac-cancer.svg) |
-| 2940 | <img src="../preview/zodiac-capricorn.svg" width="52" height="52" alt="zodiac-capricorn"> | [`zodiac-capricorn`](../../svg/zodiac-capricorn.svg) |
-| 2941 | <img src="../preview/zodiac-gemini.svg" width="52" height="52" alt="zodiac-gemini"> | [`zodiac-gemini`](../../svg/zodiac-gemini.svg) |
-| 2942 | <img src="../preview/zodiac-leo.svg" width="52" height="52" alt="zodiac-leo"> | [`zodiac-leo`](../../svg/zodiac-leo.svg) |
-| 2943 | <img src="../preview/zodiac-libra.svg" width="52" height="52" alt="zodiac-libra"> | [`zodiac-libra`](../../svg/zodiac-libra.svg) |
-| 2944 | <img src="../preview/zodiac-ophiuchus.svg" width="52" height="52" alt="zodiac-ophiuchus"> | [`zodiac-ophiuchus`](../../svg/zodiac-ophiuchus.svg) |
-| 2945 | <img src="../preview/zodiac-pisces.svg" width="52" height="52" alt="zodiac-pisces"> | [`zodiac-pisces`](../../svg/zodiac-pisces.svg) |
-| 2946 | <img src="../preview/zodiac-sagittarius.svg" width="52" height="52" alt="zodiac-sagittarius"> | [`zodiac-sagittarius`](../../svg/zodiac-sagittarius.svg) |
-| 2947 | <img src="../preview/zodiac-scorpio.svg" width="52" height="52" alt="zodiac-scorpio"> | [`zodiac-scorpio`](../../svg/zodiac-scorpio.svg) |
-| 2948 | <img src="../preview/zodiac-taurus.svg" width="52" height="52" alt="zodiac-taurus"> | [`zodiac-taurus`](../../svg/zodiac-taurus.svg) |
-| 2949 | <img src="../preview/zodiac-virgo.svg" width="52" height="52" alt="zodiac-virgo"> | [`zodiac-virgo`](../../svg/zodiac-virgo.svg) |
-| 2950 | <img src="../preview/zoom-in.svg" width="52" height="52" alt="zoom-in"> | [`zoom-in`](../../svg/zoom-in.svg) |
-| 2951 | <img src="../preview/zoom-out.svg" width="52" height="52" alt="zoom-out"> | [`zoom-out`](../../svg/zoom-out.svg) |
+| Nr. | Gefüllt | Nicht gefüllt | ID |
+|---:|:---:|:---:|:---|
+| 2952 | <img src="../preview/zap.svg" width="52" height="52" alt="zap"> | <img src="../preview-outline/zap.svg" width="52" height="52" alt="zap, nicht gefüllt"> | `zap`<br>[SVG](../../svg/zap.svg) · [Outline](../../outline/zap.svg) |
+| 2953 | <img src="../preview/zap-cards.svg" width="52" height="52" alt="zap-cards"> | <img src="../preview-outline/zap-cards.svg" width="52" height="52" alt="zap-cards, nicht gefüllt"> | `zap-cards`<br>[SVG](../../svg/zap-cards.svg) · [Outline](../../outline/zap-cards.svg) |
+| 2954 | <img src="../preview/zap-contour.svg" width="52" height="52" alt="zap-contour"> | <img src="../preview-outline/zap-contour.svg" width="52" height="52" alt="zap-contour, nicht gefüllt"> | `zap-contour`<br>[SVG](../../svg/zap-contour.svg) · [Outline](../../outline/zap-contour.svg) |
+| 2955 | <img src="../preview/zap-off.svg" width="52" height="52" alt="zap-off"> | <img src="../preview-outline/zap-off.svg" width="52" height="52" alt="zap-off, nicht gefüllt"> | `zap-off`<br>[SVG](../../svg/zap-off.svg) · [Outline](../../outline/zap-off.svg) |
+| 2956 | <img src="../preview/zap-squircle.svg" width="52" height="52" alt="zap-squircle"> | <img src="../preview-outline/zap-squircle.svg" width="52" height="52" alt="zap-squircle, nicht gefüllt"> | `zap-squircle`<br>[SVG](../../svg/zap-squircle.svg) · [Outline](../../outline/zap-squircle.svg) |
+| 2957 | <img src="../preview/zodiac-aquarius.svg" width="52" height="52" alt="zodiac-aquarius"> | <img src="../preview-outline/zodiac-aquarius.svg" width="52" height="52" alt="zodiac-aquarius, nicht gefüllt"> | `zodiac-aquarius`<br>[SVG](../../svg/zodiac-aquarius.svg) · [Outline](../../outline/zodiac-aquarius.svg) |
+| 2958 | <img src="../preview/zodiac-aries.svg" width="52" height="52" alt="zodiac-aries"> | <img src="../preview-outline/zodiac-aries.svg" width="52" height="52" alt="zodiac-aries, nicht gefüllt"> | `zodiac-aries`<br>[SVG](../../svg/zodiac-aries.svg) · [Outline](../../outline/zodiac-aries.svg) |
+| 2959 | <img src="../preview/zodiac-cancer.svg" width="52" height="52" alt="zodiac-cancer"> | <img src="../preview-outline/zodiac-cancer.svg" width="52" height="52" alt="zodiac-cancer, nicht gefüllt"> | `zodiac-cancer`<br>[SVG](../../svg/zodiac-cancer.svg) · [Outline](../../outline/zodiac-cancer.svg) |
+| 2960 | <img src="../preview/zodiac-capricorn.svg" width="52" height="52" alt="zodiac-capricorn"> | <img src="../preview-outline/zodiac-capricorn.svg" width="52" height="52" alt="zodiac-capricorn, nicht gefüllt"> | `zodiac-capricorn`<br>[SVG](../../svg/zodiac-capricorn.svg) · [Outline](../../outline/zodiac-capricorn.svg) |
+| 2961 | <img src="../preview/zodiac-gemini.svg" width="52" height="52" alt="zodiac-gemini"> | <img src="../preview-outline/zodiac-gemini.svg" width="52" height="52" alt="zodiac-gemini, nicht gefüllt"> | `zodiac-gemini`<br>[SVG](../../svg/zodiac-gemini.svg) · [Outline](../../outline/zodiac-gemini.svg) |
+| 2962 | <img src="../preview/zodiac-leo.svg" width="52" height="52" alt="zodiac-leo"> | <img src="../preview-outline/zodiac-leo.svg" width="52" height="52" alt="zodiac-leo, nicht gefüllt"> | `zodiac-leo`<br>[SVG](../../svg/zodiac-leo.svg) · [Outline](../../outline/zodiac-leo.svg) |
+| 2963 | <img src="../preview/zodiac-libra.svg" width="52" height="52" alt="zodiac-libra"> | <img src="../preview-outline/zodiac-libra.svg" width="52" height="52" alt="zodiac-libra, nicht gefüllt"> | `zodiac-libra`<br>[SVG](../../svg/zodiac-libra.svg) · [Outline](../../outline/zodiac-libra.svg) |
+| 2964 | <img src="../preview/zodiac-ophiuchus.svg" width="52" height="52" alt="zodiac-ophiuchus"> | <img src="../preview-outline/zodiac-ophiuchus.svg" width="52" height="52" alt="zodiac-ophiuchus, nicht gefüllt"> | `zodiac-ophiuchus`<br>[SVG](../../svg/zodiac-ophiuchus.svg) · [Outline](../../outline/zodiac-ophiuchus.svg) |
+| 2965 | <img src="../preview/zodiac-pisces.svg" width="52" height="52" alt="zodiac-pisces"> | <img src="../preview-outline/zodiac-pisces.svg" width="52" height="52" alt="zodiac-pisces, nicht gefüllt"> | `zodiac-pisces`<br>[SVG](../../svg/zodiac-pisces.svg) · [Outline](../../outline/zodiac-pisces.svg) |
+| 2966 | <img src="../preview/zodiac-sagittarius.svg" width="52" height="52" alt="zodiac-sagittarius"> | <img src="../preview-outline/zodiac-sagittarius.svg" width="52" height="52" alt="zodiac-sagittarius, nicht gefüllt"> | `zodiac-sagittarius`<br>[SVG](../../svg/zodiac-sagittarius.svg) · [Outline](../../outline/zodiac-sagittarius.svg) |
+| 2967 | <img src="../preview/zodiac-scorpio.svg" width="52" height="52" alt="zodiac-scorpio"> | <img src="../preview-outline/zodiac-scorpio.svg" width="52" height="52" alt="zodiac-scorpio, nicht gefüllt"> | `zodiac-scorpio`<br>[SVG](../../svg/zodiac-scorpio.svg) · [Outline](../../outline/zodiac-scorpio.svg) |
+| 2968 | <img src="../preview/zodiac-taurus.svg" width="52" height="52" alt="zodiac-taurus"> | <img src="../preview-outline/zodiac-taurus.svg" width="52" height="52" alt="zodiac-taurus, nicht gefüllt"> | `zodiac-taurus`<br>[SVG](../../svg/zodiac-taurus.svg) · [Outline](../../outline/zodiac-taurus.svg) |
+| 2969 | <img src="../preview/zodiac-virgo.svg" width="52" height="52" alt="zodiac-virgo"> | <img src="../preview-outline/zodiac-virgo.svg" width="52" height="52" alt="zodiac-virgo, nicht gefüllt"> | `zodiac-virgo`<br>[SVG](../../svg/zodiac-virgo.svg) · [Outline](../../outline/zodiac-virgo.svg) |
+| 2970 | <img src="../preview/zoom-in.svg" width="52" height="52" alt="zoom-in"> | <img src="../preview-outline/zoom-in.svg" width="52" height="52" alt="zoom-in, nicht gefüllt"> | `zoom-in`<br>[SVG](../../svg/zoom-in.svg) · [Outline](../../outline/zoom-in.svg) |
+| 2971 | <img src="../preview/zoom-out.svg" width="52" height="52" alt="zoom-out"> | <img src="../preview-outline/zoom-out.svg" width="52" height="52" alt="zoom-out, nicht gefüllt"> | `zoom-out`<br>[SVG](../../svg/zoom-out.svg) · [Outline](../../outline/zoom-out.svg) |
 
 [← Y](y.md) · [Alle Buchstaben](../../ICONS.md)

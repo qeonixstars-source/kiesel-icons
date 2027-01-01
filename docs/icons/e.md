@@ -4,53 +4,53 @@
 
 [← D](d.md) · [Alle Buchstaben](../../ICONS.md) · [F →](f.md)
 
-| Nr. | Icon | ID |
-|---:|:---:|:---|
-| 894 | <img src="../preview/ear.svg" width="52" height="52" alt="ear"> | [`ear`](../../svg/ear.svg) |
-| 895 | <img src="../preview/ear-off.svg" width="52" height="52" alt="ear-off"> | [`ear-off`](../../svg/ear-off.svg) |
-| 896 | <img src="../preview/earbuds.svg" width="52" height="52" alt="earbuds"> | [`earbuds`](../../svg/earbuds.svg) |
-| 897 | <img src="../preview/earbuds-off.svg" width="52" height="52" alt="earbuds-off"> | [`earbuds-off`](../../svg/earbuds-off.svg) |
-| 898 | <img src="../preview/earth.svg" width="52" height="52" alt="earth"> | [`earth`](../../svg/earth.svg) |
-| 899 | <img src="../preview/earth-lock.svg" width="52" height="52" alt="earth-lock"> | [`earth-lock`](../../svg/earth-lock.svg) |
-| 900 | <img src="../preview/easter-egg.svg" width="52" height="52" alt="easter-egg"> | [`easter-egg`](../../svg/easter-egg.svg) |
-| 901 | <img src="../preview/eclipse.svg" width="52" height="52" alt="eclipse"> | [`eclipse`](../../svg/eclipse.svg) |
-| 902 | <img src="../preview/egg.svg" width="52" height="52" alt="egg"> | [`egg`](../../svg/egg.svg) |
-| 903 | <img src="../preview/egg-crack.svg" width="52" height="52" alt="egg-crack"> | [`egg-crack`](../../svg/egg-crack.svg) |
-| 904 | <img src="../preview/egg-fried.svg" width="52" height="52" alt="egg-fried"> | [`egg-fried`](../../svg/egg-fried.svg) |
-| 905 | <img src="../preview/egg-off.svg" width="52" height="52" alt="egg-off"> | [`egg-off`](../../svg/egg-off.svg) |
-| 906 | <img src="../preview/eighth-note.svg" width="52" height="52" alt="eighth-note"> | [`eighth-note`](../../svg/eighth-note.svg) |
-| 907 | <img src="../preview/eighth-notes.svg" width="52" height="52" alt="eighth-notes"> | [`eighth-notes`](../../svg/eighth-notes.svg) |
-| 908 | <img src="../preview/eject.svg" width="52" height="52" alt="eject"> | [`eject`](../../svg/eject.svg) |
-| 909 | <img src="../preview/elevator.svg" width="52" height="52" alt="elevator"> | [`elevator`](../../svg/elevator.svg) |
-| 910 | <img src="../preview/ellipse.svg" width="52" height="52" alt="ellipse"> | [`ellipse`](../../svg/ellipse.svg) |
-| 911 | <img src="../preview/ellipsis.svg" width="52" height="52" alt="ellipsis"> | [`ellipsis`](../../svg/ellipsis.svg) |
-| 912 | <img src="../preview/ellipsis-vertical.svg" width="52" height="52" alt="ellipsis-vertical"> | [`ellipsis-vertical`](../../svg/ellipsis-vertical.svg) |
-| 913 | <img src="../preview/emirati-dirham.svg" width="52" height="52" alt="emirati-dirham"> | [`emirati-dirham`](../../svg/emirati-dirham.svg) |
-| 914 | <img src="../preview/engine.svg" width="52" height="52" alt="engine"> | [`engine`](../../svg/engine.svg) |
-| 915 | <img src="../preview/equal.svg" width="52" height="52" alt="equal"> | [`equal`](../../svg/equal.svg) |
-| 916 | <img src="../preview/equal-approximately.svg" width="52" height="52" alt="equal-approximately"> | [`equal-approximately`](../../svg/equal-approximately.svg) |
-| 917 | <img src="../preview/equal-approximately-not.svg" width="52" height="52" alt="equal-approximately-not"> | [`equal-approximately-not`](../../svg/equal-approximately-not.svg) |
-| 918 | <img src="../preview/equal-not.svg" width="52" height="52" alt="equal-not"> | [`equal-not`](../../svg/equal-not.svg) |
-| 919 | <img src="../preview/equalizer-bars.svg" width="52" height="52" alt="equalizer-bars"> | [`equalizer-bars`](../../svg/equalizer-bars.svg) |
-| 920 | <img src="../preview/eraser.svg" width="52" height="52" alt="eraser"> | [`eraser`](../../svg/eraser.svg) |
-| 921 | <img src="../preview/ethernet-port.svg" width="52" height="52" alt="ethernet-port"> | [`ethernet-port`](../../svg/ethernet-port.svg) |
-| 922 | <img src="../preview/euro.svg" width="52" height="52" alt="euro"> | [`euro`](../../svg/euro.svg) |
-| 923 | <img src="../preview/ev-charger.svg" width="52" height="52" alt="ev-charger"> | [`ev-charger`](../../svg/ev-charger.svg) |
-| 924 | <img src="../preview/exam.svg" width="52" height="52" alt="exam"> | [`exam`](../../svg/exam.svg) |
-| 925 | <img src="../preview/exclamation-mark.svg" width="52" height="52" alt="exclamation-mark"> | [`exclamation-mark`](../../svg/exclamation-mark.svg) |
-| 926 | <img src="../preview/expand.svg" width="52" height="52" alt="expand"> | [`expand`](../../svg/expand.svg) |
-| 927 | <img src="../preview/exponent.svg" width="52" height="52" alt="exponent"> | [`exponent`](../../svg/exponent.svg) |
-| 928 | <img src="../preview/external-link.svg" width="52" height="52" alt="external-link"> | [`external-link`](../../svg/external-link.svg) |
-| 929 | <img src="../preview/eye.svg" width="52" height="52" alt="eye"> | [`eye`](../../svg/eye.svg) |
-| 930 | <img src="../preview/eye-check.svg" width="52" height="52" alt="eye-check"> | [`eye-check`](../../svg/eye-check.svg) |
-| 931 | <img src="../preview/eye-closed.svg" width="52" height="52" alt="eye-closed"> | [`eye-closed`](../../svg/eye-closed.svg) |
-| 932 | <img src="../preview/eye-cog.svg" width="52" height="52" alt="eye-cog"> | [`eye-cog`](../../svg/eye-cog.svg) |
-| 933 | <img src="../preview/eye-dashed.svg" width="52" height="52" alt="eye-dashed"> | [`eye-dashed`](../../svg/eye-dashed.svg) |
-| 934 | <img src="../preview/eye-lock.svg" width="52" height="52" alt="eye-lock"> | [`eye-lock`](../../svg/eye-lock.svg) |
-| 935 | <img src="../preview/eye-off.svg" width="52" height="52" alt="eye-off"> | [`eye-off`](../../svg/eye-off.svg) |
-| 936 | <img src="../preview/eye-plus.svg" width="52" height="52" alt="eye-plus"> | [`eye-plus`](../../svg/eye-plus.svg) |
-| 937 | <img src="../preview/eye-search.svg" width="52" height="52" alt="eye-search"> | [`eye-search`](../../svg/eye-search.svg) |
-| 938 | <img src="../preview/eye-sparkles.svg" width="52" height="52" alt="eye-sparkles"> | [`eye-sparkles`](../../svg/eye-sparkles.svg) |
-| 939 | <img src="../preview/eye-x.svg" width="52" height="52" alt="eye-x"> | [`eye-x`](../../svg/eye-x.svg) |
+| Nr. | Gefüllt | Nicht gefüllt | ID |
+|---:|:---:|:---:|:---|
+| 894 | <img src="../preview/ear.svg" width="52" height="52" alt="ear"> | <img src="../preview-outline/ear.svg" width="52" height="52" alt="ear, nicht gefüllt"> | `ear`<br>[SVG](../../svg/ear.svg) · [Outline](../../outline/ear.svg) |
+| 895 | <img src="../preview/ear-off.svg" width="52" height="52" alt="ear-off"> | <img src="../preview-outline/ear-off.svg" width="52" height="52" alt="ear-off, nicht gefüllt"> | `ear-off`<br>[SVG](../../svg/ear-off.svg) · [Outline](../../outline/ear-off.svg) |
+| 896 | <img src="../preview/earbuds.svg" width="52" height="52" alt="earbuds"> | <img src="../preview-outline/earbuds.svg" width="52" height="52" alt="earbuds, nicht gefüllt"> | `earbuds`<br>[SVG](../../svg/earbuds.svg) · [Outline](../../outline/earbuds.svg) |
+| 897 | <img src="../preview/earbuds-off.svg" width="52" height="52" alt="earbuds-off"> | <img src="../preview-outline/earbuds-off.svg" width="52" height="52" alt="earbuds-off, nicht gefüllt"> | `earbuds-off`<br>[SVG](../../svg/earbuds-off.svg) · [Outline](../../outline/earbuds-off.svg) |
+| 898 | <img src="../preview/earth.svg" width="52" height="52" alt="earth"> | <img src="../preview-outline/earth.svg" width="52" height="52" alt="earth, nicht gefüllt"> | `earth`<br>[SVG](../../svg/earth.svg) · [Outline](../../outline/earth.svg) |
+| 899 | <img src="../preview/earth-lock.svg" width="52" height="52" alt="earth-lock"> | <img src="../preview-outline/earth-lock.svg" width="52" height="52" alt="earth-lock, nicht gefüllt"> | `earth-lock`<br>[SVG](../../svg/earth-lock.svg) · [Outline](../../outline/earth-lock.svg) |
+| 900 | <img src="../preview/easter-egg.svg" width="52" height="52" alt="easter-egg"> | <img src="../preview-outline/easter-egg.svg" width="52" height="52" alt="easter-egg, nicht gefüllt"> | `easter-egg`<br>[SVG](../../svg/easter-egg.svg) · [Outline](../../outline/easter-egg.svg) |
+| 901 | <img src="../preview/eclipse.svg" width="52" height="52" alt="eclipse"> | <img src="../preview-outline/eclipse.svg" width="52" height="52" alt="eclipse, nicht gefüllt"> | `eclipse`<br>[SVG](../../svg/eclipse.svg) · [Outline](../../outline/eclipse.svg) |
+| 902 | <img src="../preview/egg.svg" width="52" height="52" alt="egg"> | <img src="../preview-outline/egg.svg" width="52" height="52" alt="egg, nicht gefüllt"> | `egg`<br>[SVG](../../svg/egg.svg) · [Outline](../../outline/egg.svg) |
+| 903 | <img src="../preview/egg-crack.svg" width="52" height="52" alt="egg-crack"> | <img src="../preview-outline/egg-crack.svg" width="52" height="52" alt="egg-crack, nicht gefüllt"> | `egg-crack`<br>[SVG](../../svg/egg-crack.svg) · [Outline](../../outline/egg-crack.svg) |
+| 904 | <img src="../preview/egg-fried.svg" width="52" height="52" alt="egg-fried"> | <img src="../preview-outline/egg-fried.svg" width="52" height="52" alt="egg-fried, nicht gefüllt"> | `egg-fried`<br>[SVG](../../svg/egg-fried.svg) · [Outline](../../outline/egg-fried.svg) |
+| 905 | <img src="../preview/egg-off.svg" width="52" height="52" alt="egg-off"> | <img src="../preview-outline/egg-off.svg" width="52" height="52" alt="egg-off, nicht gefüllt"> | `egg-off`<br>[SVG](../../svg/egg-off.svg) · [Outline](../../outline/egg-off.svg) |
+| 906 | <img src="../preview/eighth-note.svg" width="52" height="52" alt="eighth-note"> | <img src="../preview-outline/eighth-note.svg" width="52" height="52" alt="eighth-note, nicht gefüllt"> | `eighth-note`<br>[SVG](../../svg/eighth-note.svg) · [Outline](../../outline/eighth-note.svg) |
+| 907 | <img src="../preview/eighth-notes.svg" width="52" height="52" alt="eighth-notes"> | <img src="../preview-outline/eighth-notes.svg" width="52" height="52" alt="eighth-notes, nicht gefüllt"> | `eighth-notes`<br>[SVG](../../svg/eighth-notes.svg) · [Outline](../../outline/eighth-notes.svg) |
+| 908 | <img src="../preview/eject.svg" width="52" height="52" alt="eject"> | <img src="../preview-outline/eject.svg" width="52" height="52" alt="eject, nicht gefüllt"> | `eject`<br>[SVG](../../svg/eject.svg) · [Outline](../../outline/eject.svg) |
+| 909 | <img src="../preview/elevator.svg" width="52" height="52" alt="elevator"> | <img src="../preview-outline/elevator.svg" width="52" height="52" alt="elevator, nicht gefüllt"> | `elevator`<br>[SVG](../../svg/elevator.svg) · [Outline](../../outline/elevator.svg) |
+| 910 | <img src="../preview/ellipse.svg" width="52" height="52" alt="ellipse"> | <img src="../preview-outline/ellipse.svg" width="52" height="52" alt="ellipse, nicht gefüllt"> | `ellipse`<br>[SVG](../../svg/ellipse.svg) · [Outline](../../outline/ellipse.svg) |
+| 911 | <img src="../preview/ellipsis.svg" width="52" height="52" alt="ellipsis"> | <img src="../preview-outline/ellipsis.svg" width="52" height="52" alt="ellipsis, nicht gefüllt"> | `ellipsis`<br>[SVG](../../svg/ellipsis.svg) · [Outline](../../outline/ellipsis.svg) |
+| 912 | <img src="../preview/ellipsis-vertical.svg" width="52" height="52" alt="ellipsis-vertical"> | <img src="../preview-outline/ellipsis-vertical.svg" width="52" height="52" alt="ellipsis-vertical, nicht gefüllt"> | `ellipsis-vertical`<br>[SVG](../../svg/ellipsis-vertical.svg) · [Outline](../../outline/ellipsis-vertical.svg) |
+| 913 | <img src="../preview/emirati-dirham.svg" width="52" height="52" alt="emirati-dirham"> | <img src="../preview-outline/emirati-dirham.svg" width="52" height="52" alt="emirati-dirham, nicht gefüllt"> | `emirati-dirham`<br>[SVG](../../svg/emirati-dirham.svg) · [Outline](../../outline/emirati-dirham.svg) |
+| 914 | <img src="../preview/engine.svg" width="52" height="52" alt="engine"> | <img src="../preview-outline/engine.svg" width="52" height="52" alt="engine, nicht gefüllt"> | `engine`<br>[SVG](../../svg/engine.svg) · [Outline](../../outline/engine.svg) |
+| 915 | <img src="../preview/equal.svg" width="52" height="52" alt="equal"> | <img src="../preview-outline/equal.svg" width="52" height="52" alt="equal, nicht gefüllt"> | `equal`<br>[SVG](../../svg/equal.svg) · [Outline](../../outline/equal.svg) |
+| 916 | <img src="../preview/equal-approximately.svg" width="52" height="52" alt="equal-approximately"> | <img src="../preview-outline/equal-approximately.svg" width="52" height="52" alt="equal-approximately, nicht gefüllt"> | `equal-approximately`<br>[SVG](../../svg/equal-approximately.svg) · [Outline](../../outline/equal-approximately.svg) |
+| 917 | <img src="../preview/equal-approximately-not.svg" width="52" height="52" alt="equal-approximately-not"> | <img src="../preview-outline/equal-approximately-not.svg" width="52" height="52" alt="equal-approximately-not, nicht gefüllt"> | `equal-approximately-not`<br>[SVG](../../svg/equal-approximately-not.svg) · [Outline](../../outline/equal-approximately-not.svg) |
+| 918 | <img src="../preview/equal-not.svg" width="52" height="52" alt="equal-not"> | <img src="../preview-outline/equal-not.svg" width="52" height="52" alt="equal-not, nicht gefüllt"> | `equal-not`<br>[SVG](../../svg/equal-not.svg) · [Outline](../../outline/equal-not.svg) |
+| 919 | <img src="../preview/equalizer-bars.svg" width="52" height="52" alt="equalizer-bars"> | <img src="../preview-outline/equalizer-bars.svg" width="52" height="52" alt="equalizer-bars, nicht gefüllt"> | `equalizer-bars`<br>[SVG](../../svg/equalizer-bars.svg) · [Outline](../../outline/equalizer-bars.svg) |
+| 920 | <img src="../preview/eraser.svg" width="52" height="52" alt="eraser"> | <img src="../preview-outline/eraser.svg" width="52" height="52" alt="eraser, nicht gefüllt"> | `eraser`<br>[SVG](../../svg/eraser.svg) · [Outline](../../outline/eraser.svg) |
+| 921 | <img src="../preview/ethernet-port.svg" width="52" height="52" alt="ethernet-port"> | <img src="../preview-outline/ethernet-port.svg" width="52" height="52" alt="ethernet-port, nicht gefüllt"> | `ethernet-port`<br>[SVG](../../svg/ethernet-port.svg) · [Outline](../../outline/ethernet-port.svg) |
+| 922 | <img src="../preview/euro.svg" width="52" height="52" alt="euro"> | <img src="../preview-outline/euro.svg" width="52" height="52" alt="euro, nicht gefüllt"> | `euro`<br>[SVG](../../svg/euro.svg) · [Outline](../../outline/euro.svg) |
+| 923 | <img src="../preview/ev-charger.svg" width="52" height="52" alt="ev-charger"> | <img src="../preview-outline/ev-charger.svg" width="52" height="52" alt="ev-charger, nicht gefüllt"> | `ev-charger`<br>[SVG](../../svg/ev-charger.svg) · [Outline](../../outline/ev-charger.svg) |
+| 924 | <img src="../preview/exam.svg" width="52" height="52" alt="exam"> | <img src="../preview-outline/exam.svg" width="52" height="52" alt="exam, nicht gefüllt"> | `exam`<br>[SVG](../../svg/exam.svg) · [Outline](../../outline/exam.svg) |
+| 925 | <img src="../preview/exclamation-mark.svg" width="52" height="52" alt="exclamation-mark"> | <img src="../preview-outline/exclamation-mark.svg" width="52" height="52" alt="exclamation-mark, nicht gefüllt"> | `exclamation-mark`<br>[SVG](../../svg/exclamation-mark.svg) · [Outline](../../outline/exclamation-mark.svg) |
+| 926 | <img src="../preview/expand.svg" width="52" height="52" alt="expand"> | <img src="../preview-outline/expand.svg" width="52" height="52" alt="expand, nicht gefüllt"> | `expand`<br>[SVG](../../svg/expand.svg) · [Outline](../../outline/expand.svg) |
+| 927 | <img src="../preview/exponent.svg" width="52" height="52" alt="exponent"> | <img src="../preview-outline/exponent.svg" width="52" height="52" alt="exponent, nicht gefüllt"> | `exponent`<br>[SVG](../../svg/exponent.svg) · [Outline](../../outline/exponent.svg) |
+| 928 | <img src="../preview/external-link.svg" width="52" height="52" alt="external-link"> | <img src="../preview-outline/external-link.svg" width="52" height="52" alt="external-link, nicht gefüllt"> | `external-link`<br>[SVG](../../svg/external-link.svg) · [Outline](../../outline/external-link.svg) |
+| 929 | <img src="../preview/eye.svg" width="52" height="52" alt="eye"> | <img src="../preview-outline/eye.svg" width="52" height="52" alt="eye, nicht gefüllt"> | `eye`<br>[SVG](../../svg/eye.svg) · [Outline](../../outline/eye.svg) |
+| 930 | <img src="../preview/eye-check.svg" width="52" height="52" alt="eye-check"> | <img src="../preview-outline/eye-check.svg" width="52" height="52" alt="eye-check, nicht gefüllt"> | `eye-check`<br>[SVG](../../svg/eye-check.svg) · [Outline](../../outline/eye-check.svg) |
+| 931 | <img src="../preview/eye-closed.svg" width="52" height="52" alt="eye-closed"> | <img src="../preview-outline/eye-closed.svg" width="52" height="52" alt="eye-closed, nicht gefüllt"> | `eye-closed`<br>[SVG](../../svg/eye-closed.svg) · [Outline](../../outline/eye-closed.svg) |
+| 932 | <img src="../preview/eye-cog.svg" width="52" height="52" alt="eye-cog"> | <img src="../preview-outline/eye-cog.svg" width="52" height="52" alt="eye-cog, nicht gefüllt"> | `eye-cog`<br>[SVG](../../svg/eye-cog.svg) · [Outline](../../outline/eye-cog.svg) |
+| 933 | <img src="../preview/eye-dashed.svg" width="52" height="52" alt="eye-dashed"> | <img src="../preview-outline/eye-dashed.svg" width="52" height="52" alt="eye-dashed, nicht gefüllt"> | `eye-dashed`<br>[SVG](../../svg/eye-dashed.svg) · [Outline](../../outline/eye-dashed.svg) |
+| 934 | <img src="../preview/eye-lock.svg" width="52" height="52" alt="eye-lock"> | <img src="../preview-outline/eye-lock.svg" width="52" height="52" alt="eye-lock, nicht gefüllt"> | `eye-lock`<br>[SVG](../../svg/eye-lock.svg) · [Outline](../../outline/eye-lock.svg) |
+| 935 | <img src="../preview/eye-off.svg" width="52" height="52" alt="eye-off"> | <img src="../preview-outline/eye-off.svg" width="52" height="52" alt="eye-off, nicht gefüllt"> | `eye-off`<br>[SVG](../../svg/eye-off.svg) · [Outline](../../outline/eye-off.svg) |
+| 936 | <img src="../preview/eye-plus.svg" width="52" height="52" alt="eye-plus"> | <img src="../preview-outline/eye-plus.svg" width="52" height="52" alt="eye-plus, nicht gefüllt"> | `eye-plus`<br>[SVG](../../svg/eye-plus.svg) · [Outline](../../outline/eye-plus.svg) |
+| 937 | <img src="../preview/eye-search.svg" width="52" height="52" alt="eye-search"> | <img src="../preview-outline/eye-search.svg" width="52" height="52" alt="eye-search, nicht gefüllt"> | `eye-search`<br>[SVG](../../svg/eye-search.svg) · [Outline](../../outline/eye-search.svg) |
+| 938 | <img src="../preview/eye-sparkles.svg" width="52" height="52" alt="eye-sparkles"> | <img src="../preview-outline/eye-sparkles.svg" width="52" height="52" alt="eye-sparkles, nicht gefüllt"> | `eye-sparkles`<br>[SVG](../../svg/eye-sparkles.svg) · [Outline](../../outline/eye-sparkles.svg) |
+| 939 | <img src="../preview/eye-x.svg" width="52" height="52" alt="eye-x"> | <img src="../preview-outline/eye-x.svg" width="52" height="52" alt="eye-x, nicht gefüllt"> | `eye-x`<br>[SVG](../../svg/eye-x.svg) · [Outline](../../outline/eye-x.svg) |
 
 [← D](d.md) · [Alle Buchstaben](../../ICONS.md) · [F →](f.md)

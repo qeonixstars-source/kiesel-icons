@@ -1,6 +1,6 @@
 # Alle Kiesel Icons
 
-2951 Icons mit Bild und ID. Tipp auf einen Buchstaben, um die Tabelle zu öffnen.
+2971 Icons mit Bild und ID. Tipp auf einen Buchstaben, um die Tabelle zu öffnen.
 
 | Seite | Vorschau | Von | Bis | Anzahl |
 |:---|:---|:---|:---|---:|
@@ -21,7 +21,7 @@
 | [**L**](docs/icons/l.md) | <img src="docs/preview/ladybug.svg" width="36" height="36" alt="ladybug"> <img src="docs/preview/leather-off.svg" width="36" height="36" alt="leather-off"> <img src="docs/preview/link-horizontal-off.svg" width="36" height="36" alt="link-horizontal-off"> | `ladybug` | `lyrics` | 171 |
 | [**M 1**](docs/icons/m-1.md) | <img src="docs/preview/magnet.svg" width="36" height="36" alt="magnet"> <img src="docs/preview/map-pin-minus-inside.svg" width="36" height="36" alt="map-pin-minus-inside"> <img src="docs/preview/message-circle-code.svg" width="36" height="36" alt="message-circle-code"> | `magnet` | `message-square-question-mark` | 114 |
 | [**M 2**](docs/icons/m-2.md) | <img src="docs/preview/message-square-quote.svg" width="36" height="36" alt="message-square-quote"> <img src="docs/preview/monitor-check.svg" width="36" height="36" alt="monitor-check"> <img src="docs/preview/mouse-cog.svg" width="36" height="36" alt="mouse-cog"> | `message-square-quote` | `music-x` | 114 |
-| [**N**](docs/icons/n.md) | <img src="docs/preview/navigation.svg" width="36" height="36" alt="navigation"> <img src="docs/preview/newspaper-check.svg" width="36" height="36" alt="newspaper-check"> <img src="docs/preview/notebook-pen.svg" width="36" height="36" alt="notebook-pen"> | `navigation` | `nut-off` | 27 |
+| [**N**](docs/icons/n.md) | <img src="docs/preview/navigation.svg" width="36" height="36" alt="navigation"> <img src="docs/preview/non-binary.svg" width="36" height="36" alt="non-binary"> <img src="docs/preview/notepad-check.svg" width="36" height="36" alt="notepad-check"> | `navigation` | `nut-off` | 47 |
 | [**O**](docs/icons/o.md) | <img src="docs/preview/octagon.svg" width="36" height="36" alt="octagon"> <img src="docs/preview/octopus.svg" width="36" height="36" alt="octopus"> <img src="docs/preview/orbit.svg" width="36" height="36" alt="orbit"> | `octagon` | `owl` | 15 |
 | [**P 1**](docs/icons/p-1.md) | <img src="docs/preview/package.svg" width="36" height="36" alt="package"> <img src="docs/preview/panel-bottom-close.svg" width="36" height="36" alt="panel-bottom-close"> <img src="docs/preview/pebbles.svg" width="36" height="36" alt="pebbles"> | `package` | `person-walking-stick` | 104 |
 | [**P 2**](docs/icons/p-2.md) | <img src="docs/preview/person-wheelchair.svg" width="36" height="36" alt="person-wheelchair"> <img src="docs/preview/pill-clock.svg" width="36" height="36" alt="pill-clock"> <img src="docs/preview/pocket-knife.svg" width="36" height="36" alt="pocket-knife"> | `person-wheelchair` | `pyramid` | 103 |
