@@ -1,6 +1,6 @@
 # Instructions for AI agents (Claude, Antigravity, others)
 
-Kiesel is a solid, soft icon set on a 24x24 grid. Every file in `svg/`, `android/`, `lists/`, `png/` and the file `icons.html` is GENERATED. Never edit those by hand: change the Python source in `kit/` and rebuild.
+Kiesel is a solid, soft icon set on a 24x24 grid. Every file in `svg/`, `android/`, `lists/`, `png/` `docs/` and the files `icons.html` and `ICONS.md` is GENERATED. Never edit those by hand: change the Python source in `kit/` and rebuild.
 
 ## Build
 ```
@@ -20,7 +20,7 @@ python3 kit/show.py bell sparkle        # writes preview.png to look at single i
 | `over.py`, `align.py`, `simple.py` | hand-drawn corrections in the dict `OV` |
 | `new.py` | icons that do not exist in Lucide: `add(category, name, tags, geometry)`; badge variants in the table `MX` |
 | `pack.py` | export and checks |
-| `table.py` | builds `icons.html`, runs at the end of `pack.py` |
+| `table.py`, `browse.py` | build `icons.html` and the tables in `ICONS.md` / `docs/`, run at the end of `pack.py` |
 
 To fix an icon, set `OV['name'] = geometry` at the end of `align.py`. To add one, call `add(...)` in `new.py` above the line `HAND=len(N)`.
 

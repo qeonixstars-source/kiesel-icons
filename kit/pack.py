@@ -65,3 +65,4 @@ if __name__=='__main__':
         im=Image.open(f'{PNG}/white/48/{n}.png').convert('RGBA').resize((38,38),3);W.paste(im,(29+i%C*56,29+i//C*56),im)
     W.save(f'{R}/lists/overview.png',optimize=True);print(W.size,len(pages))
     import table;table.main()
+    import browse;browse.main()

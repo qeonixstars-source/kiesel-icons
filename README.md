@@ -1,6 +1,8 @@
 # Kiesel Icons 1.3.1
 2951 solid, soft icons on a 24x24 grid, covering all Lucide names plus many additions.
 
+## [➜ Alle Icons mit ID ansehen](ICONS.md)
+
 ![Overview](lists/overview.png)
 
 - `icons.html` searchable table of all icons and IDs, works offline: download it and open it in a browser
