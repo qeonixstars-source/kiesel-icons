@@ -118,7 +118,7 @@ OV['lectern']=center(U(line([(16,6.4),(16,2.6),(12.4,2.6)],2.1),P((1.8,7.4,1.4),
 from outline import badge
 # ---- 1.6.1: Lucide's own poses, filled with clean cuts
 from svgpathtools import parse_path as _pp
-# ---- languages: two bubbles, each with one sharp corner
+# ---- languages: two bubbles with tails (picked by the owner)
 def _wen(x,y,s,w):
     k=s/5
     g=U(L(w,(-5*k,-2.7*k),(5*k,-2.7*k)),L(w,(0,-5.2*k),(0,-2.7*k)),line(bez((3.1*k,-2.7*k),(2.4*k,1*k),(-.5*k,3.9*k),(-4.5*k,5.3*k)),w),line(bez((-3.1*k,-2.7*k),(-2.4*k,1*k),(.5*k,3.9*k),(4.5*k,5.3*k)),w))
@@ -126,10 +126,12 @@ def _wen(x,y,s,w):
 def _a(x,y,h,w,qf=.47,f=.72):
     t=y-h/2+w/2;b=y+h/2-w/2;q=(b-t)*qf
     return soft(U(L(w,(x-q,b),(x,t),(x+q,b)),L(w*.88,(x-q*f,t+(b-t)*f),(x+q*f,t+(b-t)*f))),0,.1)
-_bq=lambda x0,y0,x1,y1,r,tip:P((x0,y0,r),(x1,y0,r),(x1,y1,.9 if tip=='r' else r),(x0,y1,.9 if tip=='l' else r))
-_b1,_b2=_bq(.9,.9,15,14.6,4.6,'l'),_bq(10.9,10.9,23.1,23.1,4.4,'r')
-OV['languages']=center(U(D(soft(D(_b1,_b2.buffer(1.35)),.5,0),_wen(7.1,6.9,3.1,1.4)),D(_b2,_a(17,16.6,8.5,1.35,.5,.75))))
-OO['languages']=center(U(soft(D(R(_b1,1.65),_b2.buffer(1.25)),.3,0),_wen(7.1,6.9,2.75,1.25),R(_b2,1.65),_a(17,16.8,6.3,1.1,.48,.77)))
+def _wz(x,y,s,w):
+    k=s/5
+    return m(U(L(w,(-5*k,-2.6*k),(5*k,-2.6*k)),line(bez((2.9*k,-2.6*k),(2.2*k,1*k),(-.6*k,3.9*k),(-4.6*k,5.3*k)),w),line(bez((-2.9*k,-2.6*k),(-2.2*k,1*k),(.6*k,3.9*k),(4.6*k,5.3*k)),w),L(w,(0,-5.3*k),(0,-2.6*k))),x,y)
+_b1=U(B(8.8,7.6,7.6,6.4,4.2),P((2.4,11,.5),(7.4,13.4,.5),(2.6,17.4,1)));_b2=U(B(15.4,15.6,7.4,6.2,4.2),P((21.8,18,.5),(16.6,21,.5),(21.8,23.6,1)))
+OV['languages']=center(U(soft(D(_b1,_wz(7.6,7.2,3,1.45),_b2.buffer(1.3)),.3,0),D(_b2,AA(11.9,11.9,18.9,19.2,1.6))))
+OO['languages']=center(U(soft(D(R(_b1,1.65),_b2.buffer(1.25)),.3,0),D(_wz(7.3,6.9,2.5,1.25),_b2.buffer(1.1)),R(_b2,1.65),_a(15.4,15.5,6.4,1.2,.48,.76)))
 def _reg(d,w=1.0,n=24):
     """closed region of an svg path, grown by half a stroke"""
     return Polygon([(z.real,z.imag) for q in _pp(d) for z in (q.point(i/n) for i in range(n))]).buffer(0).buffer(w,quad_segs=Q)
