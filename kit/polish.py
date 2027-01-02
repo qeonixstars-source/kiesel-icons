@@ -118,17 +118,18 @@ OV['lectern']=center(U(line([(16,6.4),(16,2.6),(12.4,2.6)],2.1),P((1.8,7.4,1.4),
 from outline import badge
 # ---- 1.6.1: Lucide's own poses, filled with clean cuts
 from svgpathtools import parse_path as _pp
-# ---- languages: one bubble, both letters cut out
+# ---- languages: two bubbles, each with one sharp corner
 def _wen(x,y,s,w):
     k=s/5
     g=U(L(w,(-5*k,-2.7*k),(5*k,-2.7*k)),L(w,(0,-5.2*k),(0,-2.7*k)),line(bez((3.1*k,-2.7*k),(2.4*k,1*k),(-.5*k,3.9*k),(-4.5*k,5.3*k)),w),line(bez((-3.1*k,-2.7*k),(-2.4*k,1*k),(.5*k,3.9*k),(4.5*k,5.3*k)),w))
     return m(g,x,y)
-def _a(x,y,h,w):
-    t=y-h/2+w/2;b=y+h/2-w/2;q=(b-t)*.47;f=.72
+def _a(x,y,h,w,qf=.47,f=.72):
+    t=y-h/2+w/2;b=y+h/2-w/2;q=(b-t)*qf
     return soft(U(L(w,(x-q,b),(x,t),(x+q,b)),L(w*.88,(x-q*f,t+(b-t)*f),(x+q*f,t+(b-t)*f))),0,.1)
-_bb=soft(U(B(12,10.4,11,9,4.9),P((4.6,17,.5),(12.6,17,.5),(6,23.4,1.2))),0,.5)
-OV['languages']=center(D(_bb,_wen(7.2,10.4,4.1,1.6),_a(17.1,10.4,9.2,1.6)))
-OO['languages']=center(U(R(_bb,1.8),_wen(7.9,10.4,3.1,1.35),_a(16.2,10.4,7.3,1.35)))
+_bq=lambda x0,y0,x1,y1,r,tip:P((x0,y0,r),(x1,y0,r),(x1,y1,.9 if tip=='r' else r),(x0,y1,.9 if tip=='l' else r))
+_b1,_b2=_bq(.9,.9,15,14.6,4.6,'l'),_bq(10.9,10.9,23.1,23.1,4.4,'r')
+OV['languages']=center(U(D(soft(D(_b1,_b2.buffer(1.35)),.5,0),_wen(7.1,6.9,3.1,1.4)),D(_b2,_a(17,16.6,8.5,1.35,.5,.75))))
+OO['languages']=center(U(soft(D(R(_b1,1.65),_b2.buffer(1.25)),.3,0),_wen(7.1,6.9,2.75,1.25),R(_b2,1.65),_a(17,16.8,6.3,1.1,.48,.77)))
 def _reg(d,w=1.0,n=24):
     """closed region of an svg path, grown by half a stroke"""
     return Polygon([(z.real,z.imag) for q in _pp(d) for z in (q.point(i/n) for i in range(n))]).buffer(0).buffer(w,quad_segs=Q)
