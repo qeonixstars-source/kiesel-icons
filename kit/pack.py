@@ -45,7 +45,7 @@ if __name__=='__main__':
     print('dups',[v for v in seen.values() if len(v)>1]);print('bytes',sum(len(t) for _,t,_,_ in res),max((len(t),n) for n,t,_,_ in res))
     print('missing',{i['name'] for i in m['icons']}-set(NAMES),'extras',sorted(set(NAMES)-{i['name'] for i in m['icons']}))
     for i in m['icons']:i['status']='reviewed'
-    m['extras']=sorted(set(NAMES)-{i['name'] for i in m['icons']}-set(new.N));m['version']='1.6.6'
+    m['extras']=sorted(set(NAMES)-{i['name'] for i in m['icons']}-set(new.N));m['version']='1.6.7'
     m['expansion']=[{'name':n,'category':a.split(':')[0],'tags':t} for n,(a,t,_) in new.N.items()];json.dump(m,open(f'{R}/manifest.json','w'),indent=1)
     f=ImageFont.load_default(size=11);F=ImageFont.load_default(size=26);cat={}
     for i in m['icons']:

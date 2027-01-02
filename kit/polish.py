@@ -126,12 +126,15 @@ def _wen(x,y,s,w):
 def _a(x,y,h,w,qf=.47,f=.72):
     t=y-h/2+w/2;b=y+h/2-w/2;q=(b-t)*qf
     return soft(U(L(w,(x-q,b),(x,t),(x+q,b)),L(w*.88,(x-q*f,t+(b-t)*f),(x+q*f,t+(b-t)*f))),0,.1)
-def _wz(x,y,s,w):
-    k=s/5
-    return m(U(L(w,(-5*k,-2.6*k),(5*k,-2.6*k)),line(bez((2.9*k,-2.6*k),(2.2*k,1*k),(-.6*k,3.9*k),(-4.6*k,5.3*k)),w),line(bez((-2.9*k,-2.6*k),(-2.2*k,1*k),(.6*k,3.9*k),(4.6*k,5.3*k)),w),L(w,(0,-5.3*k),(0,-2.6*k))),x,y)
-_b1=U(B(8.8,7.6,7.6,6.4,4.2),P((2.4,11,.5),(7.4,13.4,.5),(2.6,17.4,1)));_b2=U(B(15.4,15.6,7.4,6.2,4.2),P((21.8,18,.5),(16.6,21,.5),(21.8,23.6,1)))
-OV['languages']=center(U(soft(D(_b1,_wz(7.6,7.2,3,1.45),_b2.buffer(1.3)),.3,0),D(_b2,AA(11.9,11.9,18.9,19.2,1.6))))
-OO['languages']=center(U(soft(D(R(_b1,1.65),_b2.buffer(1.25)),.3,0),D(_wz(7.3,6.9,2.5,1.25),_b2.buffer(1.1)),R(_b2,1.65),_a(15.4,15.5,6.4,1.2,.48,.76)))
+def _wn(x,y,s,w,f=3.3,h=5.3):
+    k=s/5;X=lambda q:line(bez((q*f*k,-2.5*k),(q*2.5*k,.9*k),(-q*.6*k,3.7*k),(-q*4.7*k,h*k)),w)
+    return soft(m(U(L(w,(-5*k,-2.5*k),(5*k,-2.5*k)),L(w,(0,-5.4*k),(0,-2.5*k)),X(1),X(-1)),x,y),0,.06)
+def _bb(x,y,a,b,r,side):
+    k=-1 if side=='l' else 1
+    return U(B(x,y,a,b,r),P((x+k*(a-1),y+b-3,.5),(x+k*(a-6.2),y+b-.6,.5),(x+k*(a-1),y+b+3.1,1)))
+_b1,_b2=_bb(8.4,7.2,7.6,6.5,4.3,'l'),_bb(16.7,16.4,6.7,5.8,3.9,'r')
+OV['languages']=center(U(D(soft(D(_b1,_b2.buffer(1.3)),.3,0),_wn(7.6,6.1,3.2,1.25,3.6,4.8)),D(_b2,_a(16.7,16.2,7.8,1.4,.5,.74))))
+OO['languages']=center(U(soft(D(R(_b1,1.6),_b2.buffer(1.2)),.3,0),_wn(7.8,6.7,2.75,1.3,3.7,4.9),R(_b2,1.6),_a(16.7,16.3,6.2,1.25,.5,.77)))
 def _reg(d,w=1.0,n=24):
     """closed region of an svg path, grown by half a stroke"""
     return Polygon([(z.real,z.imag) for q in _pp(d) for z in (q.point(i/n) for i in range(n))]).buffer(0).buffer(w,quad_segs=Q)
