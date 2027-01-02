@@ -118,6 +118,19 @@ OV['lectern']=center(U(line([(16,6.4),(16,2.6),(12.4,2.6)],2.1),P((1.8,7.4,1.4),
 from outline import badge
 # ---- 1.6.1: Lucide's own poses, filled with clean cuts
 from svgpathtools import parse_path as _pp
+# ---- languages: free character, letter on a tile
+def _wen(x,y,s,w):
+    k=s/5
+    g=U(L(w,(-5*k,-2.7*k),(5*k,-2.7*k)),L(w,(0,-5.2*k),(0,-2.7*k)),line(bez((3.1*k,-2.7*k),(2.4*k,1*k),(-.5*k,3.9*k),(-4.5*k,5.3*k)),w),line(bez((-3.1*k,-2.7*k),(-2.4*k,1*k),(.5*k,3.9*k),(4.5*k,5.3*k)),w))
+    return m(g,x,y)
+def _a(x,y,h,w):
+    t=y-h/2+w/2;b=y+h/2-w/2;q=(b-t)*.47;f=.72
+    return soft(U(L(w,(x-q,b),(x,t),(x+q,b)),L(w*.88,(x-q*f,t+(b-t)*f),(x+q*f,t+(b-t)*f))),0,.1)
+_tl=B(15.8,15.8,7.4,7.4,4.2)
+def _lg(w,o):
+    z=soft(D(_wen(7,7.3,5.8,w),_tl.buffer(1.3)),.12,0)
+    return center(U(z,U(R(_tl,1.7),_a(15.8,15.5,8.3,1.3)) if o else D(_tl,_a(15.8,15.5,9.8,1.5))))
+OV['languages']=_lg(2.4,0);OO['languages']=_lg(1.95,1)
 def _reg(d,w=1.0,n=24):
     """closed region of an svg path, grown by half a stroke"""
     return Polygon([(z.real,z.imag) for q in _pp(d) for z in (q.point(i/n) for i in range(n))]).buffer(0).buffer(w,quad_segs=Q)
